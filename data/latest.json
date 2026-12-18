@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T06:53:39.444230+00:00",
-  "generated_date": "2026-12-17",
-  "generated_time": "12:23:39 SL",
+  "generated_at": "2026-12-18T06:15:53.142554+00:00",
+  "generated_date": "2026-12-18",
+  "generated_time": "11:45:53 SL",
   "stories": [
     {
       "id": "manual_byd_jkcg_surcharge",
@@ -171,56 +171,98 @@
       "is_new": false
     },
     {
-      "headline": "CFMOTO and ZEEHO Extend Islandwide Dealer Network",
-      "url": "https://www.lankabusinessnews.com/cfmoto-and-zeeho-extend-islandwide-dealer-network/",
+      "headline": "HONOR Secures Two Golds and a Silver at SLIM Brand Excellence Awards 2026",
+      "url": "https://www.lankabusinessnews.com/honor-secures-two-golds-and-a-silver-at-slim-brand-excellence-awards-2026/",
       "source": "Lanka Business News",
       "domain": "www.lankabusinessnews.com",
-      "date": "17 Dec 2026 · 09:45 SL",
-      "ts": 1797480946000,
-      "snippet": "Over 50 locations planned islandwide Hayleys Mobility Limited, mobility arm of Hayleys Fentons Limited has expanded CFMOTO and ZEEHO’s, availability to 10 locations across the island, making them more accessible to customers. The rollout provides access to CFMOTO motorcycles and ZEEHO electric scooters, with options sp",
+      "date": "18 Dec 2026 · 08:44 SL",
+      "ts": 1797563674000,
+      "snippet": "Singer Sri Lanka PLC is proud to announce that HONOR, a key smartphone brand in Singer’s portfolio, has secured two Gold Awards and a Silver Award at the SLIM Brand Excellence Awards 2026, marking a significant milestone in the brand’s growth and recognition in the Sri Lankan market. HONOR received Gold Awards for Best",
       "client": "hayleys",
       "fetch_type": "direct_mentions",
       "category": "mention",
       "relevance_score": 1.0,
       "matched_terms": [
-        "Hayleys"
+        "Singer Sri Lanka"
       ],
       "source_rank": 4,
       "is_low_relevance": false,
-      "cluster_id": "7ed91e7f75ad",
+      "cluster_id": "e6c2463922d7",
       "is_primary_in_cluster": true,
       "is_new": true
     },
     {
-      "headline": "Hayleys Solar Brings Sustainable Water Access to Wildlife at Yala National Park",
-      "url": "https://www.lankabusinessnews.com/hayleys-solar-brings-sustainable-water-access-to-wildlife-at-yala-national-park/",
-      "source": "Lanka Business News",
-      "domain": "www.lankabusinessnews.com",
-      "date": "17 Dec 2026 · 08:41 SL",
-      "ts": 1797477098000,
-      "snippet": "CSR initiative supports wildlife conservation by providing sustainable water supply to 35 waterholes during dry conditions. Hayleys Solar, Sri Lanka’s No. 1 renewable energy solutions provider and a member of the Hayleys Group has collaborated with the Department of Wildlife Conservation to address water scarcity affec",
-      "client": "hayleys",
+      "client": "byd",
+      "headline": "Sri Lanka’s No. 1 NEV brand BYD launches seven-seater Ti7 SUV",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMUxNMHNWbDFNQmw0TXpsam1rZEVLNkZKaWlZcGNaOVl5QnF3cDBsMkRlc1lRaHVwNlpIY2xDRGVrN3RVbUFFWHFqbE90elRrWExUbjExQU1xUGJ6cXVfVVktbGVISmM1aWtRcVpqbldJY2xVX3lvdm5CbFpuLUpfRWh1eEo?oc=5",
+      "source": "Island.lk",
+      "domain": "news.google.com",
+      "date": "18 Dec 2026 · 05:35 SL",
+      "ts": 1797552336000,
+      "snippet": "Sri Lanka’s No. 1 NEV brand BYD launches seven-seater Ti7 SUV Island.lk",
       "fetch_type": "direct_mentions",
       "category": "mention",
       "relevance_score": 1.0,
       "matched_terms": [
-        "Hayleys"
+        "BYD"
       ],
-      "source_rank": 4,
+      "source_rank": 3,
       "is_low_relevance": false,
-      "cluster_id": "c8db41d34a70",
+      "cluster_id": "8f9e563abd8f",
+      "is_primary_in_cluster": true,
+      "is_new": true
+    },
+    {
+      "client": "hnb",
+      "headline": "HNB Life raises the bar for employee experience with Taste of Talent 2026",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSjdBc0tQYUhORHVVX3ZXRUVZREYyOXhObUFRSEVzZ2NoQ1lIQWNBTm5hb1U5VGVjS21xZFdiaHJyRHhpejNzZ1F0cHNieG1LV2wya2dBM2dGUm9kTXRmLXBVRTNzbExWcC1oc25CQkVEN0RVdjFjRmV1TEZIZUFVSzBLWlRzRVBmQm05MGdCNGtBOFo1NFdF?oc=5",
+      "source": "Island.lk",
+      "domain": "news.google.com",
+      "date": "18 Dec 2026 · 05:35 SL",
+      "ts": 1797552336000,
+      "snippet": "HNB Life raises the bar for employee experience with Taste of Talent 2026 Island.lk",
+      "fetch_type": "direct_mentions",
+      "category": "mention",
+      "relevance_score": 1.0,
+      "matched_terms": [
+        "HNB"
+      ],
+      "source_rank": 3,
+      "is_low_relevance": false,
+      "cluster_id": "0ad14177b8ba",
+      "is_primary_in_cluster": true,
+      "is_new": true
+    },
+    {
+      "client": "mas",
+      "headline": "MAS Holdings strongly rejects claims of a shift to Tamil Nadu, reiterates continued commitment to Sri Lanka",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUHZjd3pnX01PVDZEeHpEdVI5MF8tV1dMR01SQ1E0Vy1tWEU3UGtUdG53eU5BLXE2S0owYUZBTmRleEZQbnRUbkxGWmZGSVRIR1p3ZHUweEVONDV6MGlod0otLUFOWXJUTWs5QnVDQVNtQWd0cXRwUnhmZFZXOEJSZXplY0FXeEs0aDlScDhnd2JZZ0VuVndLdGpMX05jREZjTGVJd3BiY29LVnp6SXBOWnJwUTRsSG1fa1FZSzF6YnlRRnZocDNCMWNtY2Q1VlRVVEJMcXl6RXlFWWM?oc=5",
+      "source": "Daily FT",
+      "domain": "news.google.com",
+      "date": "17 Dec 2026 · 06:29 SL",
+      "ts": 1797469143000,
+      "snippet": "MAS Holdings strongly rejects claims of a shift to Tamil Nadu, reiterates continued commitment to Sri Lanka Daily FT",
+      "fetch_type": "direct_mentions",
+      "category": "mention",
+      "relevance_score": 1.0,
+      "matched_terms": [
+        "MAS Holdings"
+      ],
+      "source_rank": 1,
+      "is_low_relevance": false,
+      "cluster_id": "f91563a4a990",
       "is_primary_in_cluster": true,
       "is_new": true
     },
     {
       "client": "pcc",
       "headline": "Ansell opens global Talent Excellence Hub at Port City Colombo",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV2hpM0x4TUsxM0MxMnNQdWhOYzhpcm9vV3VUUDY4anB2bHc0SU9STDNfdk5zaWsyTzgwaW1BdTNvNWRuVUUtVXQzeGp4OG8zMDRzWXM5QzhFd2pyQ2t5X1BiYzE0Mk13aUpZT3kzOXpMcTlQaTdIU3plY0Z5T1hNR3N2TE5BcVVxT0hJbG5jZDE5aEZuTjJqQ01BMjBtSjFaZkU1NEhYaTNFdWIxTUQwZFVR?oc=5",
-      "source": "Ceylon Daily News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDhTQVc3cE8tRTN0SGNTeG5YTnd6YjR6UGNVbEd4b2ZDam4tUE02VmZKWXVGOGpYQ2NrMTMwZEY3em5EUHNvM1VhTThkUVlRY0thM3A5aFlPMnpPcnhQbm5FZHRoNTF5WEZzdEZxeE9BZnBDNDlKY0loMUVhSGJuZHpzN3Z6ak1PTk5ZTkVpR0E1N0l3SDl2Q0lLbENYdU5SRkJN?oc=5",
+      "source": "Daily FT",
       "domain": "news.google.com",
-      "date": "17 Dec 2026 · 01:40 SL",
-      "ts": 1797451831000,
-      "snippet": "Ansell opens global Talent Excellence Hub at Port City Colombo Ceylon Daily News",
+      "date": "17 Dec 2026 · 06:29 SL",
+      "ts": 1797469143000,
+      "snippet": "Ansell opens global Talent Excellence Hub at Port City Colombo Daily FT",
       "fetch_type": "direct_mentions",
       "category": "mention",
       "relevance_score": 1.0,
@@ -273,7 +315,7 @@
       "is_low_relevance": false,
       "cluster_id": "42817279ac8a",
       "is_primary_in_cluster": true,
-      "is_new": true
+      "is_new": false
     },
     {
       "client": "hnb",
@@ -298,24 +340,24 @@
     },
     {
       "client": "hayleys",
-      "headline": "Hayleys Fentons wins gold at the 2026 National Management Excellence Awards - Lanka Business News",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9FVl93WWpYVUVPUG1WZnY4OFd2bTkwMlV2Wl9YQ2tqYzJfSW1xTVE1NEJVOXg3ZEd4bUE4?oc=5",
-      "source": "Howl.Link",
+      "headline": "Hayleys Mobility opens CFMOTO’s authorised dealership in Piliyandala",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNblJtQm1zRFFEYzRTcUZSeE5ZaGtKX09pUXRzM0JNN0w5b1FFa1luRHRSbWZhWFJyMGFKdXZjdlM4eThUUVBCUnFCQjZpNEZYUXRvWmVId05mMXFVWDdJRDYyLW0tSUVQV09jbE00b1lXVFdZUTNHTEEwZUhLQXdWc2hXaU5JZDFmWmxHWTdzcEhoMGpVTkx0eTRzWVdpYVhXZ0NXdnBTOGl1VXh2eXRnQWlDM2lkeWdWU0hRaw?oc=5",
+      "source": "Daily Mirror - Sri Lanka",
       "domain": "news.google.com",
-      "date": "15 Dec 2026 · 11:19 SL",
-      "ts": 1797313797000,
-      "snippet": "Hayleys Fentons wins gold at the 2026 National Management Excellence Awards - Lanka Business News Howl.Link",
+      "date": "15 Dec 2026 · 13:00 SL",
+      "ts": 1797319805000,
+      "snippet": "Hayleys Mobility opens CFMOTO’s authorised dealership in Piliyandala Daily Mirror - Sri Lanka",
       "fetch_type": "direct_mentions",
       "category": "mention",
       "relevance_score": 1.0,
       "matched_terms": [
         "Hayleys"
       ],
-      "source_rank": 3,
+      "source_rank": 1,
       "is_low_relevance": false,
-      "cluster_id": "20dd9b7172c5",
+      "cluster_id": "f0c234f9c6d1",
       "is_primary_in_cluster": true,
-      "is_new": false
+      "is_new": true
     },
     {
       "client": "byd",
@@ -379,6 +421,27 @@
       "cluster_id": "f3b453479057",
       "is_primary_in_cluster": true,
       "is_new": false
+    },
+    {
+      "client": "mas",
+      "headline": "Is MAS Holdings Moving to Tamil Nadu? Misleading",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMWVITzRmMFFYUVZWelFUNnc3R21VdTNRWU02QlI3UjlDUXl3dzAxTDdyNVFEeF9yWURZS3lUU18xNnpYbUptQUw1WGVNVmZFaDlLLXF6Ym5mQ19mWV82WGVCR2xIVTNVa1hYUGV1VVhsZmo3cTJiaHpKN09DWDU4ODd4dXVRNjdlOWlzOHNiQlFvbnF6SmRCOVgxTG8?oc=5",
+      "source": "Fact Crescendo Sri Lanka",
+      "domain": "news.google.com",
+      "date": "14 Dec 2026 · 16:43 SL",
+      "ts": 1797246790000,
+      "snippet": "Is MAS Holdings Moving to Tamil Nadu? Misleading Fact Crescendo Sri Lanka",
+      "fetch_type": "direct_mentions",
+      "category": "mention",
+      "relevance_score": 1.0,
+      "matched_terms": [
+        "MAS Holdings"
+      ],
+      "source_rank": 3,
+      "is_low_relevance": false,
+      "cluster_id": "dab38407e0f2",
+      "is_primary_in_cluster": true,
+      "is_new": true
     },
     {
       "client": "hayleys",
@@ -507,6 +570,27 @@
       "is_new": false
     },
     {
+      "client": "mas",
+      "headline": "MAS Holdings closes Balangoda factory and limits Kilinochchi operations",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdmxrV3ROa0VMeGlhanZnOHdIbUNQUFpIa1gxVjBpWVRaM05EdFpEaGNRQmZuRmNrUUQwWW5WeGp3Q2VoVDBHcTZxNi1RRW1uU2RaNDNhX0pWRnZhckRwZGM3TU5QR1JjLWZMMVNHb0RoeHMzUk9wc2tyRzRGdlpDNEp0T3NDR09NckhnV2hvcw?oc=5",
+      "source": "Gossip Lanka News",
+      "domain": "news.google.com",
+      "date": "11 Dec 2026 · 09:45 SL",
+      "ts": 1796962500000,
+      "snippet": "MAS Holdings closes Balangoda factory and limits Kilinochchi operations Gossip Lanka News",
+      "fetch_type": "direct_mentions",
+      "category": "mention",
+      "relevance_score": 1.0,
+      "matched_terms": [
+        "MAS Holdings"
+      ],
+      "source_rank": 3,
+      "is_low_relevance": false,
+      "cluster_id": "a5b4d4a52fef",
+      "is_primary_in_cluster": true,
+      "is_new": true
+    },
+    {
       "client": "hayleys",
       "headline": "Another vehicle imported by Hayleys loses a rear wheel!",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXA3NW9JVEcxeF9SdU5XUTRsNERnWW96cENfZ3JDeldFcnc3dmhzdnVjRm95dzFQVU9fMWxRNzRsOVpJOGZSNnR5U2FJaXE0dk9uN3BwWGM3bDRQcG1nbklKRVA1Wmt2dWFnZWV2VDRuS0pBbVZQbW5oT1JLOXA4Vy1iQ28wTF9IN2RFbWJMSGs5S0RhVGlLUnJNR0tBUQ?oc=5",
@@ -526,6 +610,48 @@
       "cluster_id": "ef4085f1e6b3",
       "is_primary_in_cluster": true,
       "is_new": false
+    },
+    {
+      "client": "hayleys",
+      "headline": "A new chapter in preventive healthcare: Hayleys introduces NURA to Sri Lanka",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGJ2aWYxSVNkN1ZCSnBzYWVOM1lRVURQWm1EaFhEaXV5RmFJR2RrM2ptMzIyQlhLemdUdkZ6UnU4elpYZFVwQ3BQeTRzWEQ2Skd0QzQtU1h0NTZ2dHM4WF9XV1lURzh6elpvZ2JJZkRhSkl0dzA0blZLa04xbzBSNkNzdVhhN3BadDNOVzNUUXhHaFlYZlVEN3pYa2lVZGlFUHU3bG9WbjdaU1FLSVE?oc=5",
+      "source": "Newswire",
+      "domain": "news.google.com",
+      "date": "09 Dec 2026 · 13:30 SL",
+      "ts": 1796803200000,
+      "snippet": "A new chapter in preventive healthcare: Hayleys introduces NURA to Sri Lanka Newswire",
+      "fetch_type": "direct_mentions",
+      "category": "mention",
+      "relevance_score": 1.0,
+      "matched_terms": [
+        "Hayleys"
+      ],
+      "source_rank": 1,
+      "is_low_relevance": false,
+      "cluster_id": "b7974e39ea5f",
+      "is_primary_in_cluster": true,
+      "is_new": true
+    },
+    {
+      "client": "pcc",
+      "headline": "Sustainable city by design: Master planning of Port City Colombo",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONURvU2t1REQ4WVlQNE1od1hCWkRVcXZIcmVKNHZEdlNZa3dNN2pyYUpHUVpYWXdyQUc1SWdBeGpLanpZenVQV09iamJkdUoxTVFJanNpOXd3b2tqX3NtdGZvd3FVZUpoYmt1MXAwbWVsNjc2LVkxLTA1TDhGeEhGT1ZuemhvSUpsSkI5X3ZuejZaZVgwNmtQWjhZcHFIamVC?oc=5",
+      "source": "Daily FT",
+      "domain": "news.google.com",
+      "date": "09 Dec 2026 · 12:30 SL",
+      "ts": 1796799627000,
+      "snippet": "Sustainable city by design: Master planning of Port City Colombo Daily FT",
+      "fetch_type": "direct_mentions",
+      "category": "mention",
+      "relevance_score": 1.0,
+      "matched_terms": [
+        "Port City Colombo"
+      ],
+      "source_rank": 1,
+      "is_low_relevance": false,
+      "cluster_id": "114aaf9b5b53",
+      "is_primary_in_cluster": true,
+      "is_new": true
     },
     {
       "client": "hnb",
@@ -550,13 +676,13 @@
     },
     {
       "client": "hnb",
-      "headline": "Sri Lanka stocks close up 0.25-pct, led by HNB and Lion Brewery",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTVg0bHdSRDdES1ZJVjVKNEpncnpkU1dHWXRvaXduQUQtSTY4cjJKbkEzdFFJYXVsSjdtbm53UzVpS2gxSU5QQ2JGVkhzWURMYVFjUUppM1ktdzh1ckFRajBicHU1al9qMElVN1ljQlFvaEIxZDRrdkh3Z3p4eUZNeS15cXEtME9NNGtVQ2hyTnVPb1VTZXlPdHBR?oc=5",
-      "source": "EconomyNext",
+      "headline": "HNB cards offer up to 70% seasonal savings",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT1A0bjZ3bGt2MGZQcElObjAxOG01QVZlLURvZXZWLWFXcHB1Z0l1US1OV2VPTHBtUllXRWh6anQ4OUV5bVNpb1g4Z2hQNGYyVE9UU2NyVkdUc1M4cm5ndGYyYlRQNEJsMXVWSWtMRVBPcmVMMEdmcEo1dHMwNUVpeXdrc3ZUdFlFQXBjZk5rMDlEQQ?oc=5",
+      "source": "Daily Mirror - Sri Lanka",
       "domain": "news.google.com",
-      "date": "03 Dec 2026 · 13:30 SL",
-      "ts": 1796284800000,
-      "snippet": "Sri Lanka stocks close up 0.25-pct, led by HNB and Lion Brewery EconomyNext",
+      "date": "09 Dec 2026 · 12:13 SL",
+      "ts": 1796798580000,
+      "snippet": "HNB cards offer up to 70% seasonal savings Daily Mirror - Sri Lanka",
       "fetch_type": "direct_mentions",
       "category": "mention",
       "relevance_score": 1.0,
@@ -565,9 +691,9 @@
       ],
       "source_rank": 1,
       "is_low_relevance": false,
-      "cluster_id": "38b1aa7ed14a",
+      "cluster_id": "90768a2ef279",
       "is_primary_in_cluster": true,
-      "is_new": false
+      "is_new": true
     },
     {
       "client": "pcc",
@@ -588,7 +714,7 @@
       "is_low_relevance": false,
       "cluster_id": "ab60c6904ecc",
       "is_primary_in_cluster": true,
-      "is_new": true
+      "is_new": false
     },
     {
       "client": "hayleys",
@@ -609,7 +735,7 @@
       "is_low_relevance": false,
       "cluster_id": "38a8b32d64ff",
       "is_primary_in_cluster": true,
-      "is_new": true
+      "is_new": false
     },
     {
       "client": "hayleys",
@@ -630,7 +756,7 @@
       "is_low_relevance": false,
       "cluster_id": "87481a14e24e",
       "is_primary_in_cluster": true,
-      "is_new": true
+      "is_new": false
     },
     {
       "client": "hnb",
@@ -735,7 +861,7 @@
       "is_low_relevance": false,
       "cluster_id": "c1109c4f67b4",
       "is_primary_in_cluster": true,
-      "is_new": true
+      "is_new": false
     },
     {
       "client": "hnb",
@@ -777,7 +903,7 @@
       "is_low_relevance": false,
       "cluster_id": "b5aabc924225",
       "is_primary_in_cluster": true,
-      "is_new": true
+      "is_new": false
     },
     {
       "client": "pcc",
@@ -785,8 +911,8 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTkxuWUxuVFdxSmdGT3JEaXcxdlFLV2RRYjVzS0lFM3pjal82anVKRjQ0MVdQeFVVbjN5c0d6aC1GM0xJVk9GWkZzZmtpM1kteWtXeUlHU1FkUDgtM3k2Qkk5dE5sbUpaSDRvODdTekNHbmdVTW1iREdQajhxRHI5NlVjd1RZdWxuWkNyLTBYMlFJeG8wSFRFSV9HbWREaWo3TFE?oc=5",
       "source": "Island.lk",
       "domain": "news.google.com",
-      "date": "26 Nov 2026 · 05:33 SL",
-      "ts": 1795651400000,
+      "date": "26 Nov 2026 · 13:30 SL",
+      "ts": 1795680000000,
       "snippet": "Port City Colombo seeking to tap Singapore’s tech sector to boost services exports Island.lk",
       "fetch_type": "direct_mentions",
       "category": "mention",
@@ -886,27 +1012,6 @@
     },
     {
       "client": "hayleys",
-      "headline": "NURA set to enter Sri Lanka through a strategic partnership with Hayleys",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUHAyWWtHLVpENmJlR2pEZjl1QWNuZkowUTdzMzc5WlNRMVktMlBsRUVudTJkRjdiXzE3Q2ZyZkJkUGxlZEI3UXpOOWg3U0ZIMXBKMjBVY2luUkl1TUtoZkwweDFRV0t6LXNtOU9mODlDb0k4eldxUkxCck1jM2RwVzBNV2QwbG5oMVZSeEd3cHhfbllMMHc?oc=5",
-      "source": "Island.lk",
-      "domain": "news.google.com",
-      "date": "24 Nov 2026 · 05:32 SL",
-      "ts": 1795478571000,
-      "snippet": "NURA set to enter Sri Lanka through a strategic partnership with Hayleys Island.lk",
-      "fetch_type": "direct_mentions",
-      "category": "mention",
-      "relevance_score": 1.0,
-      "matched_terms": [
-        "Hayleys"
-      ],
-      "source_rank": 3,
-      "is_low_relevance": false,
-      "cluster_id": "52f63919b751",
-      "is_primary_in_cluster": true,
-      "is_new": true
-    },
-    {
-      "client": "hayleys",
       "headline": "NURA and Hayleys partner to launch AI-powered health screening in Sri Lanka",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSC1kMWI4bkl0LUQyMmJiSDAwRG5sYTY3TVFYQkI3bm1mRlBjMlAwUldfbmliYm56X1p5T3pjVGtpQTNRQ2J4ZTN0QlBUa1ZvbW1qTjdCcnBQRThNeW4tTFU2YXNxZlJjMUZ6QVlRTE9hY2lOV1lhY2ZleUp4WFpVOVJwektZNVVnQnBsVUpBOGlnY2IxMGlyRnBR?oc=5",
       "source": "Island.lk",
@@ -948,27 +1053,6 @@
       "is_new": false
     },
     {
-      "client": "hayleys",
-      "headline": "NURA partners with Hayleys subsidiary to expand into Sri Lanka",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdldYR0RiNmZBNGN1YTl5M1o0R0VPUURYV0loZ0U0Wk11b0d0d3lnMFo0cm1kckFKTG1tZGhxakhvMUlzRlF5UmVTdW4zakhuQy1Ca0hvRXZGWnBRekgzdjBQM0lMTkNoN1oxSGhNX000eEdlbVpUeURKOU81a1pfa0J0eU1Pckh3OWdMUXozNk51ckxhRnY4UTVKUkdvRHBrNzUySWFvNVQzUQ?oc=5",
-      "source": "Hiru News",
-      "domain": "news.google.com",
-      "date": "23 Nov 2026 · 13:30 SL",
-      "ts": 1795420800000,
-      "snippet": "NURA partners with Hayleys subsidiary to expand into Sri Lanka Hiru News",
-      "fetch_type": "direct_mentions",
-      "category": "mention",
-      "relevance_score": 1.0,
-      "matched_terms": [
-        "Hayleys"
-      ],
-      "source_rank": 3,
-      "is_low_relevance": false,
-      "cluster_id": "347372a4eeea",
-      "is_primary_in_cluster": true,
-      "is_new": true
-    },
-    {
       "client": "pcc",
       "headline": "CHEC, Home Lands launch construction at Port City Colombo",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcC1GNjl3QmFjMU1lTkdxdE5xWDVvRk9OcEl6TjdhSnNPeEVWa2RfekVfVVhmZTBMWTB5a1JUNS1ueGVTRFhGeVhweHJhSXFfcVRSNEtuc3dHeS02Z3VXa1E5bWo4TEFPTXUwc1E4c3dSX3ZCb1JyZU9ucTVRekxpMWRQaDBsTHprWkxsYzdLVUx2RlMyT3d1dWdHNkdSX2E1NjlETS01bEJKOWQzX21Mb0dNc3FEWHVh?oc=5",
@@ -987,17 +1071,38 @@
       "is_low_relevance": false,
       "cluster_id": "6b7a2176e717",
       "is_primary_in_cluster": true,
+      "is_new": false
+    },
+    {
+      "client": "pcc",
+      "headline": "Colombo Port City grants rule-based incentives with clear eligibility and approval framework",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOS05Uzh3QjEtaF9EQ05jQ3JFb0k3MXVjN2JZeWFMRjhDd2NyalBzTE12aWlLNllEZ1NxZlhJZ2xuX2Uxa0ptMTgzRWZKZ3NDMEYxcmQzLTh0NGE4V3lleDZVV21SbFVfZTRPeVVNa0UtOFZpc0YzTjVPZmxFNmtXNmZtNlQ2V3FtWVIxT1RRbndlUGY5VWZrRml5OEJJWmpLdUNvSUhIOGFDWlpvUTZnRHdTZkdvTE5adlVfQ05hLTJGUmVmZE9za3BOeHY3SlFreXA5eXJB?oc=5",
+      "source": "Daily Mirror - Sri Lanka",
+      "domain": "news.google.com",
+      "date": "20 Nov 2026 · 13:30 SL",
+      "ts": 1795161600000,
+      "snippet": "Colombo Port City grants rule-based incentives with clear eligibility and approval framework Daily Mirror - Sri Lanka",
+      "fetch_type": "direct_mentions",
+      "category": "mention",
+      "relevance_score": 1.0,
+      "matched_terms": [
+        "Colombo Port City"
+      ],
+      "source_rank": 1,
+      "is_low_relevance": false,
+      "cluster_id": "046d232dd0be",
+      "is_primary_in_cluster": true,
       "is_new": true
     },
     {
       "client": "hnb",
-      "headline": "HNB FINANCE surpasses Rs. 100 billion in assets as first-half profit rises 50%",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeFd3bi02WXdDRFBfcXlxR3dFVllxRWlCekFQVGNiMXhqeERFdlVsVUwzZUtOd2thZlMxamFISzRoNXlUeWdQbDRvT1JXME4tUDI5S2t4bmtGcm5weWdFUVdJTmlhbk02c29hQ1loM2l5SVc0QWZhcVdoaURvejF0UHJZN0gyQ2tkVl81aFRJM0RyR0RaWTRUZUlCN0Q3bnNXZjBIMW0yU3BIVHRBbWVDeWdrTTEzNFpSUmJpcFF0N2Q4MTln?oc=5",
-      "source": "Ceylon Daily News",
+      "headline": "HNB FINANCE surpasses Rs.100bn in assets as 1H profit rises 50%",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM3F0OUcyRmV3SUdJT1pOUjdxcHY1anVkMXdsa2hvNDF2cDZoYVh3aGp5QkV5VGNuTFEwY25CemdPMV84WU9OcXB3NkNHc25PdnZ6M3pBeURoLXVEeElBcGNEYTF0dmFfaHFqWjdmX3VPYXh1Y3VlSG85bHVyN3JyWW42eXY5MDVfeEIzRFREanFOQkc2UXdHTVNycTNkZ0J6NXN6T21PMzUwUHhqMTJfdHd4bFVNUQ?oc=5",
+      "source": "Daily Mirror - Sri Lanka",
       "domain": "news.google.com",
       "date": "19 Nov 2026 · 13:30 SL",
       "ts": 1795075200000,
-      "snippet": "HNB FINANCE surpasses Rs. 100 billion in assets as first-half profit rises 50% Ceylon Daily News",
+      "snippet": "HNB FINANCE surpasses Rs.100bn in assets as 1H profit rises 50% Daily Mirror - Sri Lanka",
       "fetch_type": "direct_mentions",
       "category": "mention",
       "relevance_score": 1.0,
@@ -1006,9 +1111,30 @@
       ],
       "source_rank": 1,
       "is_low_relevance": false,
-      "cluster_id": "e360853a0ab0",
+      "cluster_id": "c43398e5f48c",
       "is_primary_in_cluster": true,
-      "is_new": false
+      "is_new": true
+    },
+    {
+      "client": "hayleys",
+      "headline": "Alumex wins silver at Presidential Environmental Awards",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1RFcV9hd0RuRE12LUFJdGM3MWVvdS0xQ3JKTncyMXFpNkdPTXJRcks5U181a19TUDJHUnJmRS1ySFliTlp6dVpJWk1mc2M4RW91Ymd0UnlPSVZLNEVNX3pZV2lWeFNKV09vbXlYVm0zc1dKUzdnZjg4UmRnRUVVMlF3Ukx5MDVhUjBMZE5jcXpjeVB2TmptN2lLcWx0aUx0Wkl1RlhxblE?oc=5",
+      "source": "Ceylon Daily News",
+      "domain": "news.google.com",
+      "date": "19 Nov 2026 · 13:30 SL",
+      "ts": 1795075200000,
+      "snippet": "Alumex wins silver at Presidential Environmental Awards Ceylon Daily News",
+      "fetch_type": "direct_mentions",
+      "category": "mention",
+      "relevance_score": 1.0,
+      "matched_terms": [
+        "Alumex"
+      ],
+      "source_rank": 1,
+      "is_low_relevance": false,
+      "cluster_id": "36fd90c2ca9d",
+      "is_primary_in_cluster": true,
+      "is_new": true
     },
     {
       "client": "pcc",
@@ -1053,77 +1179,52 @@
       "is_new": false
     },
     {
-      "client": "byd",
-      "headline": "DENZA marks one year in Sri Lanka, redefining the luxury new energy experience",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTVXUGNLb09pMDhXN1d3V2NJZVYtbDUwRXVjRjJVN1M1OGZMb0lDckUyV1FPRG9TZzBzeWJWRDNrS1JRZkRlZ2dkTXpIdk5pQVNNQXVSMGdoa3ZSSVBGQXNJV29PYVdIcjNGNzgyMHNGV25nVE54NV9VSnNxTjJ6LVhINkdxa2NPMmg3dm9LMTdVcWEwWndOUDdyRVR3V1BjLS1CbGtjZGVoQzc5bFdpMA?oc=5",
-      "source": "Newswire",
+      "client": "hnb",
+      "headline": "Foreign investors dump Sri Lankan rupee bonds for eighth straight week",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTnJ6SFFKNGcxelZlVVR1VWZRSktXQXZsNF9NUUdYaFNCdWQ5R3dfNVd6UVBnY210NTNPUTJvU0JrM1YzMUd3SXJXeVltdy1HZThyTl9hR1dUWWxsaWdKRjNCaVpMcmNMZFhZV1JLVF81QXlpRi1uRi1nVWlqQjJOUC0zMlR2UXNFSjZGb0JIME5yeXZBSTZhZlZUSDdfRVdja2NHMEd0SQ?oc=5",
+      "source": "Tamil Guardian",
       "domain": "news.google.com",
-      "date": "17 Nov 2026 · 13:30 SL",
-      "ts": 1794902400000,
-      "snippet": "DENZA marks one year in Sri Lanka, redefining the luxury new energy experience Newswire",
-      "fetch_type": "direct_mentions",
-      "category": "mention",
-      "relevance_score": 1.0,
-      "matched_terms": [
-        "Denza"
-      ],
-      "source_rank": 1,
-      "is_low_relevance": false,
-      "cluster_id": "e1c01d558441",
-      "is_primary_in_cluster": true,
-      "is_new": false
-    },
-    {
-      "client": "pcc",
-      "headline": "Prime Melwa granted strategic business status under Colombo Port City Act",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNDdJQWlpM19nZHE4cjlkM09nNHFpd0RBS2JOOVBfcExBeHZtV1ZkN2Q3ajlia2g0SmxJaERPVkJld21WbDQ3UlJEY0JyYldVeEJEX21WS1pwSlNJSTd2X0NnZmg2TnJFem9HRUU5c1FER3dpbmVUV2ExWUEyLWNuZldTNENTcW92cjN4SXNqaU45VFhNZ1BsN19ST1kyNElWLURweXV5Z0JlTkx1bHc?oc=5",
-      "source": "Newswire",
-      "domain": "news.google.com",
-      "date": "17 Nov 2026 · 13:30 SL",
-      "ts": 1794902400000,
-      "snippet": "Prime Melwa granted strategic business status under Colombo Port City Act Newswire",
-      "fetch_type": "direct_mentions",
-      "category": "mention",
-      "relevance_score": 1.0,
-      "matched_terms": [
-        "Colombo Port City"
-      ],
-      "source_rank": 1,
-      "is_low_relevance": false,
-      "cluster_id": "26f58c5ab034",
-      "is_primary_in_cluster": true,
-      "is_new": false
-    },
-    {
-      "client": "pcc",
-      "headline": "Construction officially begins on Colombo Port City’s 40-storey Central Park Boulevard towers",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbEhza2pjVFlfRWVjNTFyby0xNUVIeHQ0YTQzbG0wTEVFUnlfQ3VtSDZ6MFJEbUYtdjZ6Sm5Jc2FyQ1ZWdDNXSk9mN1hma0wyZmdYdUlBUWwwV2o0NW9wQTJRS1k2WjRkT1dSTDllTlNSYTZ0OEFGTlRuMl9rSndtaXRYQzVDRFRQYjd2Z2doRUhRbXNIcXRFcEdJX3VOX2F4eVI1VHZ4UW1pV1FsY3RrbHJMcWU4UWx2dEdTQ21JRlR3cWd3SzZjV1hUdFFxaEZaQkE?oc=5",
-      "source": "Hiru News",
-      "domain": "news.google.com",
-      "date": "17 Nov 2026 · 13:30 SL",
-      "ts": 1794902400000,
-      "snippet": "Construction officially begins on Colombo Port City’s 40-storey Central Park Boulevard towers Hiru News",
-      "fetch_type": "direct_mentions",
-      "category": "mention",
-      "relevance_score": 1.0,
-      "matched_terms": [
-        "Colombo Port City"
-      ],
+      "date": "17 Dec 2026 · 20:39 SL",
+      "ts": 1797520183000,
+      "snippet": "Foreign investors dump Sri Lankan rupee bonds for eighth straight week Tamil Guardian",
+      "fetch_type": "industry_watch",
+      "category": "industry",
+      "relevance_score": 0.7,
+      "matched_terms": [],
       "source_rank": 3,
       "is_low_relevance": false,
-      "cluster_id": "e2c6904bd202",
+      "cluster_id": "efe2a543ef82",
       "is_primary_in_cluster": true,
-      "is_new": false
+      "is_new": true
     },
     {
       "client": "hnb",
-      "headline": "Global economic risks: CBSL Governor calls for forward-looking policies",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYbW5fQkJOcVBlN2gwa2FFVmpGelFBd01BRXV3enZLdHgyQnhFSEh0ekhDWTZKaWF4Q3dTUmJPaExOM2hmVXJJSnEwRl96a09CQUUyNDVhektsMG4xbkZ4cDdOblU5Zw?oc=5",
-      "source": "The Morning",
+      "headline": "India trains 60 Sri Lankan Central Bank officials in Chennai",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY1hCbHdoMmRERHh4ZXNaQ2pKMlNvYWxOUzN0VU9ZN1Z6QVhCLW8tYTd6UGxkQXpGaS0yNEU0V1BHSjlVZXNWbXV5bHFxOXNfcnhXcjhGaXU2TjRJcWFNcGt5eWNtN3ZoMWEwQ19RekNsZEx4N1Y5TzJHZlVYVTBUQ0F6bWotNGY0UDNZeFoxQ05RbHEwYWh2VUdsRQ?oc=5",
+      "source": "Tamil Guardian",
       "domain": "news.google.com",
-      "date": "17 Dec 2026 · 02:11 SL",
-      "ts": 1797453713000,
-      "snippet": "Global economic risks: CBSL Governor calls for forward-looking policies The Morning",
+      "date": "17 Dec 2026 · 15:43 SL",
+      "ts": 1797502439000,
+      "snippet": "India trains 60 Sri Lankan Central Bank officials in Chennai Tamil Guardian",
+      "fetch_type": "industry_watch",
+      "category": "industry",
+      "relevance_score": 0.7,
+      "matched_terms": [],
+      "source_rank": 3,
+      "is_low_relevance": false,
+      "cluster_id": "9dbb2536b8f6",
+      "is_primary_in_cluster": true,
+      "is_new": true
+    },
+    {
+      "client": "hnb",
+      "headline": "CBSL rates today: Rupee depreciates further against US Dollar",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTVqUDdMcC1lSmZRQVdXT3ZQa3FOOWVrblFNTnhGTS1yYzF1Qk5NaGhaaVhodG5mc0NxNnZBbVcta2w4LVQxOXpTTm9HVWFTWVNOZzUwd0ptcl85NnQ1NTMxVEZBOEFYUmZFemxPcEVNUHVndk9zY0p1Sk1lbDNqZFRvbk9PcFBKSDV5enJzVDEwLWNTQ0swSTJJQmNMOGc?oc=5",
+      "source": "Newswire",
+      "domain": "news.google.com",
+      "date": "17 Dec 2026 · 13:22 SL",
+      "ts": 1797493943000,
+      "snippet": "CBSL rates today: Rupee depreciates further against US Dollar Newswire",
       "fetch_type": "industry_watch",
       "category": "industry",
       "relevance_score": 0.7,
@@ -1132,7 +1233,28 @@
       ],
       "source_rank": 1,
       "is_low_relevance": false,
-      "cluster_id": "8b8cd39e2d8b",
+      "cluster_id": "042079fc5afc",
+      "is_primary_in_cluster": true,
+      "is_new": false
+    },
+    {
+      "client": "hnb",
+      "headline": "Capacity building program for 60 CBSL officers in India | Daily FT - newspaper",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNlZkNThmOWZQTWRDcGxjejFVMjlEWXRqNkV2S3BITkUxMUNCbkhjaXgwTERGd0FrR2k5YmlCNWpVdk5oRFRYRXpZNXcwYnFZTlRiODNRUzZnMmUtOHdaTVRsaXhaSUcwZnBNLWQ5WkgtQlRMY0hGdTZvbGpUQmI3bThhaERMNVVSZ2RzdTBiVWRPWkgyTU5UMWhqRGw1eDhpMUVEWklnNUtjQQ?oc=5",
+      "source": "Magzter",
+      "domain": "news.google.com",
+      "date": "17 Dec 2026 · 09:33 SL",
+      "ts": 1797480198000,
+      "snippet": "Capacity building program for 60 CBSL officers in India | Daily FT - newspaper Magzter",
+      "fetch_type": "industry_watch",
+      "category": "industry",
+      "relevance_score": 0.7,
+      "matched_terms": [
+        "CBSL"
+      ],
+      "source_rank": 3,
+      "is_low_relevance": false,
+      "cluster_id": "3dd48a77b948",
       "is_primary_in_cluster": true,
       "is_new": true
     },
@@ -1155,17 +1277,17 @@
       "is_low_relevance": false,
       "cluster_id": "63ca1c6973d5",
       "is_primary_in_cluster": true,
-      "is_new": true
+      "is_new": false
     },
     {
       "client": "hnb",
-      "headline": "CBSL rates today: Rupee depreciates further against US Dollar",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc1VEdGJHanA0OVc2cTBiUXYzR0phekJsa2dXczltTXNVNXEtMWZHZWdDYWZxVXJJSWQ3M0lIUUhhbGhKLVpPblVkYVU0VXNkTmRnSXlNamhmZE4wYndaM0VRVDV5eHJJams4LW1tSHJ3dHdSOGpJQWI4R2hSWS1DbDhMTlozNDNMSFlzeDZmM2Zmd3BSVkhRQ3ZWRWk?oc=5",
-      "source": "Newswire",
+      "headline": "Central Bank conducts 15th IRC and 7th CBSL-ADB-APAEA Joint Workshop",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT1c0aUdlUEZsVS1vekJtZEJOSFNtZURaVXU4cUlpRldkd0JmX0VmSGFCQnJHVG95THY4cmU3dElWYlUwa1JMRGV4NGtBSnpqYVA1UjlMUV9NdlAycko2bXlsNEc3aU01b2pCcWdkb180VlREQmhYYkFUVW53d2pSYUVjeUFpMFRIUHhsMmhZcnlHWUp1Qlh6dGZVRlU0bm1yRE13bUVteS0yeGUybk1VUU91U253dw?oc=5",
+      "source": "Daily Mirror - Sri Lanka",
       "domain": "news.google.com",
-      "date": "16 Dec 2026 · 12:30 SL",
-      "ts": 1797404406000,
-      "snippet": "CBSL rates today: Rupee depreciates further against US Dollar Newswire",
+      "date": "16 Dec 2026 · 12:25 SL",
+      "ts": 1797404100000,
+      "snippet": "Central Bank conducts 15th IRC and 7th CBSL-ADB-APAEA Joint Workshop Daily Mirror - Sri Lanka",
       "fetch_type": "industry_watch",
       "category": "industry",
       "relevance_score": 0.7,
@@ -1174,9 +1296,9 @@
       ],
       "source_rank": 1,
       "is_low_relevance": false,
-      "cluster_id": "042079fc5afc",
+      "cluster_id": "d798cd83f8e8",
       "is_primary_in_cluster": true,
-      "is_new": false
+      "is_new": true
     },
     {
       "client": "hnb",
@@ -1201,24 +1323,66 @@
     },
     {
       "client": "hnb",
-      "headline": "Central Bank of Sri Lanka to pay for coal imports",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaVFyOUxaQUtfaDVQQmp4TzBRZ1MzSmF4TnpoNmNYSmVjNnBXdVJyVW9JTWUwMGZzOHppaGIxLXRaTGM4aTRmSTZmdEtCRDFuMndBZ3pIVU9fcU1yN19hTnRCNkFSX0ZUMGpNdVQ2V3hPVHU5a3BzcXdIZnVVN2ZZREdMZVEyMzFCVEx6cVlHNA?oc=5",
-      "source": "Maritime Gateway",
+      "headline": "CBSL Governor calls for forward-looking policies to tackle global economic risks",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uZlQzcS14YVVIWWhpR1Faai1IejZTc2JvTlpVRUhic0RwVzMwaDY3OUNkN01SSWdDM0JfcFdSRUkzbUxJTDZF?oc=5",
+      "source": "Ada Derana",
       "domain": "news.google.com",
-      "date": "14 Dec 2026 · 10:53 SL",
-      "ts": 1797225820000,
-      "snippet": "Central Bank of Sri Lanka to pay for coal imports Maritime Gateway",
+      "date": "16 Dec 2026 · 08:08 SL",
+      "ts": 1797388698000,
+      "snippet": "CBSL Governor calls for forward-looking policies to tackle global economic risks Ada Derana",
       "fetch_type": "industry_watch",
       "category": "industry",
       "relevance_score": 0.7,
       "matched_terms": [
-        "Central Bank of Sri Lanka"
+        "CBSL"
       ],
-      "source_rank": 3,
+      "source_rank": 1,
       "is_low_relevance": false,
-      "cluster_id": "2522c1ca51aa",
+      "cluster_id": "18a5bb6f1cdb",
       "is_primary_in_cluster": true,
-      "is_new": false
+      "is_new": true
+    },
+    {
+      "client": "hnb",
+      "headline": "No Crypto for Local Payments: CBSL Governor Outlines Legal Limits on Digital Assets",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnblhnQm1zYUhtUnk2NlRKS2NqZEUyRklhUW5JSnlHYlZvVmt5UHVFUGdMQmlaZFNwMlZDY2pzajdPcGk4SUV3X2gyNnBVQ2lNbXhLUVB3?oc=5",
+      "source": "Ada Derana Biz English",
+      "domain": "news.google.com",
+      "date": "14 Dec 2026 · 13:30 SL",
+      "ts": 1797235200000,
+      "snippet": "No Crypto for Local Payments: CBSL Governor Outlines Legal Limits on Digital Assets Ada Derana Biz English",
+      "fetch_type": "industry_watch",
+      "category": "industry",
+      "relevance_score": 0.7,
+      "matched_terms": [
+        "CBSL"
+      ],
+      "source_rank": 1,
+      "is_low_relevance": false,
+      "cluster_id": "743d4aef2638",
+      "is_primary_in_cluster": true,
+      "is_new": true
+    },
+    {
+      "client": "hnb",
+      "headline": "CBSL Issues Public Warning Against Max App Media Ltd. and Affiliates for Operating Prohibited Schemes",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54aDFzV0dkNzBWQ1R3NFBQalYydHVzdTVsVk9wRV9TZXJBa082RHZ0WkdLSEgxYTh3dk9xa1JJZWlYbTBWX1k0VU1fYWFKaWVKaFpEdWhB?oc=5",
+      "source": "Ada Derana Biz English",
+      "domain": "news.google.com",
+      "date": "14 Dec 2026 · 13:30 SL",
+      "ts": 1797235200000,
+      "snippet": "CBSL Issues Public Warning Against Max App Media Ltd. and Affiliates for Operating Prohibited Schemes Ada Derana Biz English",
+      "fetch_type": "industry_watch",
+      "category": "industry",
+      "relevance_score": 0.7,
+      "matched_terms": [
+        "CBSL"
+      ],
+      "source_rank": 1,
+      "is_low_relevance": false,
+      "cluster_id": "1b53d2bbfa01",
+      "is_primary_in_cluster": true,
+      "is_new": true
     },
     {
       "client": "hnb",
@@ -1243,6 +1407,48 @@
     },
     {
       "client": "hnb",
+      "headline": "Harsha demands credible growth plan amid Treasury-CBSL tug-of-war",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNzBXaUlCWTZOY0tOV05YM0N3dUwzMlloNGxyWENIR2JEUVVrNWlFUHR0MGI0SmZoZEhDVlNwNkF1cGJSYXdQQjFEVElFM3A3cFU3Vm9PcWc0dHBMMi1WdE1sSU4yUlpFTWJ1Z0lHSWN5bDRmblctcmlhWWR6blU3WkpGMWxuQmJnd3l1cUdQb3JuMDJ1Ym5HZHl6LW9neGlyX0I3R0tn?oc=5",
+      "source": "Daily FT",
+      "domain": "news.google.com",
+      "date": "14 Dec 2026 · 02:01 SL",
+      "ts": 1797193865000,
+      "snippet": "Harsha demands credible growth plan amid Treasury-CBSL tug-of-war Daily FT",
+      "fetch_type": "industry_watch",
+      "category": "industry",
+      "relevance_score": 0.7,
+      "matched_terms": [
+        "CBSL"
+      ],
+      "source_rank": 1,
+      "is_low_relevance": false,
+      "cluster_id": "304bc13bfd74",
+      "is_primary_in_cluster": true,
+      "is_new": true
+    },
+    {
+      "client": "hnb",
+      "headline": "CBSL Governor calls for shift from economic stabilisation to productivity-led transformation",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVTlwVE9xNmxsa1hhSlFKTlQtXzFLbWtXa09sMzhyUUN2S1pFWFNYelFaZGxnYXFtdVRzcG1ncmRjU1Z5SU1hbzlmWWw4MExiNE1hUy1UUnNYMzlfc1k2dDAwakVMYi1oaFZLaUFqTlQ1Y0g0ck0zcV9PelVBZ24wa0R5ejZQdTNaYnYwZllnUnZmTkdYTktOaEtZNHAzenQ1OUJwVThzMkNSRmdnaGZrcjFOSEhDR3VzWFN5OU1XWkdOWFBEZE92aG1PMA?oc=5",
+      "source": "Daily FT",
+      "domain": "news.google.com",
+      "date": "14 Dec 2026 · 01:56 SL",
+      "ts": 1797193565000,
+      "snippet": "CBSL Governor calls for shift from economic stabilisation to productivity-led transformation Daily FT",
+      "fetch_type": "industry_watch",
+      "category": "industry",
+      "relevance_score": 0.7,
+      "matched_terms": [
+        "CBSL"
+      ],
+      "source_rank": 1,
+      "is_low_relevance": false,
+      "cluster_id": "60817a745466",
+      "is_primary_in_cluster": true,
+      "is_new": true
+    },
+    {
+      "client": "hnb",
       "headline": "Sri Lanka’s gold reserves increase by 33.3% in November – CBSL",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2cDVSTUZPbVRiY1ZrU1M4OGl3dDM0SUVfcHZsdy1JSy1xaVQ3cTI1RzVYbDN0MWNzOFlRWDJHcWtmRy1XU044?oc=5",
       "source": "Ada Derana",
@@ -1264,12 +1470,33 @@
     },
     {
       "client": "hnb",
+      "headline": "Sri Lanka’s inflation driven by supply, global shocks – CBSL Governor",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMVBXWmZ5THk0OVU5RzlEZzc4T0tjV0Q4RW9MOWNHc1ZwRjlJRm9IMmpkMUFwd1hZX3hNdmdEQ3g1T2hCOGdmYjhNVldOalA1aFpuakpuSVpBckJQbTMyemRNclprejFCd3pKbXJWYnVwNktqajNGRTNqb0UtaUIxYTF6cFR2dkxWNzlXcmNSQ0pVVl9nZ3ZxRHlhcGRzaTJtaHM3UXhFLUNRSV9XLXJzNUgyTzhhQ2xySTFrYg?oc=5",
+      "source": "Ceylon Daily News",
+      "domain": "news.google.com",
+      "date": "12 Dec 2026 · 01:20 SL",
+      "ts": 1797018631000,
+      "snippet": "Sri Lanka’s inflation driven by supply, global shocks – CBSL Governor Ceylon Daily News",
+      "fetch_type": "industry_watch",
+      "category": "industry",
+      "relevance_score": 0.7,
+      "matched_terms": [
+        "CBSL"
+      ],
+      "source_rank": 1,
+      "is_low_relevance": false,
+      "cluster_id": "a0fb5c7b342a",
+      "is_primary_in_cluster": true,
+      "is_new": true
+    },
+    {
+      "client": "hnb",
       "headline": "Sri Lanka seeks to spur fintech innovation with revamped regulatory sandbox",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbThfR2Fkd1FxN0ZiVVppSmpLUy0zdUJzMTcwWld1czNlbUVGTi1EZ3dmYUxFcDg3dnlQX0JJT1NlUk95SU5oZkRuMFlPVUtJRXhPZWtYLWQ2QkE5NlBIbTY2LWpMbmlTSTFOcU1rb1hyZXhfYjNlWjlxZzdPd0hWVmJyYzJZMk9TZDN6Vy1nZmtGYm9Nak5tRVNjaDlBOFY4UldSUUIwa1c1dlE?oc=5",
       "source": "EconomyNext",
       "domain": "news.google.com",
-      "date": "09 Dec 2026 · 16:06 SL",
-      "ts": 1796812567000,
+      "date": "09 Dec 2026 · 13:30 SL",
+      "ts": 1796803200000,
       "snippet": "Sri Lanka seeks to spur fintech innovation with revamped regulatory sandbox EconomyNext",
       "fetch_type": "industry_watch",
       "category": "industry",
@@ -1300,101 +1527,38 @@
       "is_low_relevance": false,
       "cluster_id": "23c24dc79a65",
       "is_primary_in_cluster": true,
-      "is_new": true
+      "is_new": false
     },
     {
-      "client": "hnb",
-      "headline": "External sector: Reserve assets surpass $ 7.1 b: CBSL",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02Z1pWZnJ6Sk43WnFFNXphV0hNRURFbGxEYUtkd3lsRWc4c0N1U1YyTmRYNTF6d2ZSQ0pLamN5a040M3lqSFhOS3A3ZC1WWUlRZGV3M1RXc1FGTmNOeTRQenhxaHctZw?oc=5",
-      "source": "The Morning",
-      "domain": "news.google.com",
-      "date": "08 Dec 2026 · 10:18 SL",
-      "ts": 1796705309000,
-      "snippet": "External sector: Reserve assets surpass $ 7.1 b: CBSL The Morning",
-      "fetch_type": "industry_watch",
-      "category": "industry",
-      "relevance_score": 0.7,
-      "matched_terms": [
-        "CBSL"
-      ],
-      "source_rank": 1,
-      "is_low_relevance": false,
-      "cluster_id": "0119f1afd277",
-      "is_primary_in_cluster": true,
-      "is_new": true
-    },
-    {
-      "client": "hnb",
-      "headline": "CBSL rates: Sri Lankan Rupee depreciates further against US Dollar",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT0hneHNDa2Z1bGVFVk1SWUpkS1JqTmN2bTVGaVNqak9teVl0MVA2NmlIWkFzOVpmcTZmTVFUS2JRN3BCcjlOc3pNbk5JRHZpXzQxZXZrNkJWX2g0N2hQTVc5MmJxWE9vVGR0WkJFMTNtVUg3NDlhWTI1RXBNazJ6UUJxd1NjUkI4VEt3Wmc0TmVkQ2t4Y2xMTldEY2MtRzBYUzUw?oc=5",
-      "source": "Newswire",
-      "domain": "news.google.com",
-      "date": "27 Nov 2026 · 13:30 SL",
-      "ts": 1795766400000,
-      "snippet": "CBSL rates: Sri Lankan Rupee depreciates further against US Dollar Newswire",
-      "fetch_type": "industry_watch",
-      "category": "industry",
-      "relevance_score": 0.7,
-      "matched_terms": [
-        "CBSL"
-      ],
-      "source_rank": 1,
-      "is_low_relevance": false,
-      "cluster_id": "13189aa1d261",
-      "is_primary_in_cluster": true,
-      "is_new": true
-    },
-    {
-      "client": "hnb",
-      "headline": "Inflation likely to exceed 9% this month — CBSL Governor",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSNWRKVnpzbEhzeW5DMllGMFNoVGE4VVpfOGNBSGNPeENzVmpmTENvWHdjdmYtakozalkzU2dLcVJMUzVVYTUySXdkZEFPTFdpd1pENFI3QXVzZzRuRnRTejBEbzFoaVlDOHZRQ0hNeDNYZEZnLXlZY2VwWHM?oc=5",
+      "client": "mas",
+      "headline": "Wins for McLarens and Brandix Essentials on Saturday",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FMUY2OGhWZk5jTzNKYW41RlNzc01RU0h5UVJYVEtRdWZJNk0zZ1ExUDhaUks5RDFidlowWThUY294TjhydTNTZUJiWkotaHpoVXpEa0RJMXk2RnZtZHRLUmx3eFNidUpud2NENDhGRHNXSGIwVlltUHE0MA?oc=5",
       "source": "Island.lk",
       "domain": "news.google.com",
-      "date": "21 Nov 2026 · 13:30 SL",
-      "ts": 1795248000000,
-      "snippet": "Inflation likely to exceed 9% this month — CBSL Governor Island.lk",
+      "date": "29 Nov 2026 · 02:52 SL",
+      "ts": 1795900971000,
+      "snippet": "Wins for McLarens and Brandix Essentials on Saturday Island.lk",
       "fetch_type": "industry_watch",
       "category": "industry",
       "relevance_score": 0.7,
       "matched_terms": [
-        "CBSL"
+        "Brandix"
       ],
       "source_rank": 3,
       "is_low_relevance": false,
-      "cluster_id": "6736d81343ef",
+      "cluster_id": "42c3cf6c4635",
       "is_primary_in_cluster": true,
       "is_new": true
     },
     {
       "client": "hnb",
-      "headline": "Near term inflation in Sri Lanka could hit 9 percent – CBSL Governor",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcmotTFpaNWY0bW1ka19PVEloMm9hdzRPSjkyUEJDTS1ZNkxLZGpqX2lRcDBtVjhGbm1PVzNuSUowSHYwOWJKYzkzeTFyYzUtZzZNZ0JwWHpvSXlZaFpGbG54Y2tMZjRhUy14dzNPbFJYZUs4dDVYRTF4a3NJVU9OY3I4Smh0bWZUQy02b2pB?oc=5",
-      "source": "Island.lk",
+      "headline": "CBSL tightens checks on $ 50,000 import advances after repeated abuse",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3dQUzFJX0VTSVY1U2xxUkE1OTl5RzA3NVF1TjVvaTJsQ19RVU5vMUtTUVRWVUFwT1BWQWxTck05Z1J5aHpjSFBGbndScEI1OURkMHRaZVhzYk5UM1ZaaGx0eVhWRU4tNzM1dkVRNGV6ajI0RlVzeGVSY1haSEdNbEtQbXFZR2FuMEhwMVpMSWZfdkRQeWJ4cVFTUy1CelJXcDgzVUtaaFpHdw?oc=5",
+      "source": "Daily FT",
       "domain": "news.google.com",
-      "date": "21 Nov 2026 · 13:30 SL",
-      "ts": 1795248000000,
-      "snippet": "Near term inflation in Sri Lanka could hit 9 percent – CBSL Governor Island.lk",
-      "fetch_type": "industry_watch",
-      "category": "industry",
-      "relevance_score": 0.7,
-      "matched_terms": [
-        "CBSL"
-      ],
-      "source_rank": 3,
-      "is_low_relevance": false,
-      "cluster_id": "8caf119117ca",
-      "is_primary_in_cluster": true,
-      "is_new": true
-    },
-    {
-      "client": "hnb",
-      "headline": "CBSL rates: Rupee steady against US Dollar",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdUhTRXVPN1gxSGxqZG9kZm5xZTlNbXN0SmxjVnBmb1lDb3ViU1FIc3RvRk1KVDhjLV9wcUl0NGs0T21Lcm4xQko4ZXFBMVRXNjhnTTVza19kLWhvOWNqbHNJYnZTak1nNHVYUnRXLTM5Zk9ULUpHa3VVMHJ0WGdCV09IWQ?oc=5",
-      "source": "Newswire",
-      "domain": "news.google.com",
-      "date": "20 Nov 2026 · 13:30 SL",
-      "ts": 1795161600000,
-      "snippet": "CBSL rates: Rupee steady against US Dollar Newswire",
+      "date": "23 Nov 2026 · 13:30 SL",
+      "ts": 1795420800000,
+      "snippet": "CBSL tightens checks on $ 50,000 import advances after repeated abuse Daily FT",
       "fetch_type": "industry_watch",
       "category": "industry",
       "relevance_score": 0.7,
@@ -1403,26 +1567,7 @@
       ],
       "source_rank": 1,
       "is_low_relevance": false,
-      "cluster_id": "03eb5d8bf635",
-      "is_primary_in_cluster": true,
-      "is_new": true
-    },
-    {
-      "client": "hnb",
-      "headline": "Sri Lanka regulator updates list of authorised deposit-taking institutions, flags two",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLVF6Z2o5VVRLU01MU3hjYmZGYzJMYl9KVlItN2NvbXFvUGlLdmZmeXBlQ3Nsb0hnMXdoczl5QTRRUTJ1cFZUNVp6TWFZZ2hsbGNLNVZuLWxia2lITWtXd1VJQlJoNXA3VHRiZk9xcDMwd1JTVE0yUmlnZ2MxNEpoSWxlOVN0Zmh1VnlHbzlBQTFQd1BVMGxOc3AyMnlDbHFUdTRtYkQtRm1MMnRuakMtT3k3XzFZcHc?oc=5",
-      "source": "EconomyNext",
-      "domain": "news.google.com",
-      "date": "18 Nov 2026 · 13:30 SL",
-      "ts": 1794988800000,
-      "snippet": "Sri Lanka regulator updates list of authorised deposit-taking institutions, flags two EconomyNext",
-      "fetch_type": "industry_watch",
-      "category": "industry",
-      "relevance_score": 0.7,
-      "matched_terms": [],
-      "source_rank": 1,
-      "is_low_relevance": false,
-      "cluster_id": "6189b0de9c44",
+      "cluster_id": "59d88430f6d0",
       "is_primary_in_cluster": true,
       "is_new": true
     },
@@ -1450,11 +1595,11 @@
     {
       "client": "hnb",
       "headline": "Indices close in green",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xTUI5cmZTZHNqbUV0eG9MYVdZUWdMR042N1B0WHJLWGtDTlJ0SDNLSjdjbXhfNGUzWmZxVkJsaVM0d1NQMXl2cExjclFUYm1aOFVQTXZObEdXM09QemN3WTBneXlrajU3LTZfOGEyQlBqQU1OV0E2ZQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wU2NVWlNrR2lpRTNBc3RhQUhNRkpleV9PeVM5eG1IazhtR3dZb2pteDNuTDJqRnNqSldzTzVHSTloNlJkQmhVZExCLXBON3RURjI4ZDNaYUZfNmN4X1Z1eE9CVTZrUHA2SE9Lbms0UWIxWWg2cngyRA?oc=5",
       "source": "Daily Mirror - Sri Lanka",
       "domain": "news.google.com",
-      "date": "20 Nov 2026 · 13:30 SL",
-      "ts": 1795161600000,
+      "date": "04 Dec 2026 · 13:43 SL",
+      "ts": 1796371980000,
       "snippet": "Indices close in green Daily Mirror - Sri Lanka",
       "fetch_type": "direct_mentions",
       "category": "market_watch",
@@ -1465,6 +1610,25 @@
       "source_rank": 1,
       "is_low_relevance": false,
       "cluster_id": "cafe64f4b40a",
+      "is_primary_in_cluster": true,
+      "is_new": false
+    },
+    {
+      "client": "mas",
+      "headline": "Galadari Hotels announces brand launch event for 'Radisson Blu Hotel Galadari Colombo'",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEVl9lNS10dFdMdE4xeFU0N2NGX0NXRUlKOFBMX0NWeERLMm8wMW9NMTdnTlRwUkxvbGVTUFdEaXFWVXNjREg0R0VUbkc3eHdqVEdWdjB3?oc=5",
+      "source": "Ada Derana Biz English",
+      "domain": "news.google.com",
+      "date": "14 Dec 2026 · 13:30 SL",
+      "ts": 1797235200000,
+      "snippet": "Galadari Hotels announces brand launch event for 'Radisson Blu Hotel Galadari Colombo' Ada Derana Biz English",
+      "fetch_type": "direct_mentions",
+      "category": "low_relevance",
+      "relevance_score": 0.0,
+      "matched_terms": [],
+      "source_rank": 1,
+      "is_low_relevance": true,
+      "cluster_id": "075a71272f41",
       "is_primary_in_cluster": true,
       "is_new": true
     },
@@ -1489,22 +1653,41 @@
     },
     {
       "client": "hayleys",
-      "headline": "Wins for McLarens Group, Expo Lanka NDB, SLIM, South Asian Technologies and Akbar Brothers Group on Saturday",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNXAtdzdaTDk5N2FpN0FpQUdLUzJmU1k0RGRMWGQ5UVlGOVlwNE1MQUJQR3pQakdjNzRYQUJRalVZTy1pTGhidWdOV1B2TGl4eGpmMmN1bE12UG91SDNteUpLYjlCc1paWU5lRXcwZkxQMGo0LV9KT0RLeVhWZU4tQUxBYmlyUVlEOHp4d2VrZTFRZjNDSnEtSWM4MktwWWowc0x1QkZlVzQxcWJiM3NXckdMX3hQV3RvcnhUNlFKX1Vxdw?oc=5",
-      "source": "Island.lk",
+      "headline": "CA Sri Lanka honours Corporate Reporting Excellence at 61st TAGS Awards 2026",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVGdpM1A1M0taeHlUM3RndkZKdWpyWHdqWjlJTlhxZzNIVk1NaF9FWUtVV1VjalB4Z0FENW5SUW14ZWRRbnpGZGVlekpFb3lOMUFJdTJBal9QdkFSbWtUamdBNUstdC1ac04tczBvUkpIU281TFBza2NncV9TNllHT2VPMW5Td3l6YlFTWF9CaU5acXA0MU1EY24yLXlPelk4TVNRLTlaa3RCb1lWeDk3SFhoQ3dnRi1oelBEbnZidkFtYmRO?oc=5",
+      "source": "Ceylon Daily News",
       "domain": "news.google.com",
-      "date": "12 Dec 2026 · 21:47 SL",
-      "ts": 1797092277000,
-      "snippet": "Wins for McLarens Group, Expo Lanka NDB, SLIM, South Asian Technologies and Akbar Brothers Group on Saturday Island.lk",
+      "date": "14 Dec 2026 · 01:16 SL",
+      "ts": 1797191170000,
+      "snippet": "CA Sri Lanka honours Corporate Reporting Excellence at 61st TAGS Awards 2026 Ceylon Daily News",
+      "fetch_type": "direct_mentions",
+      "category": "low_relevance",
+      "relevance_score": 0.0,
+      "matched_terms": [],
+      "source_rank": 1,
+      "is_low_relevance": true,
+      "cluster_id": "81eebc169e46",
+      "is_primary_in_cluster": true,
+      "is_new": true
+    },
+    {
+      "client": "mas",
+      "headline": "MAS to close Balangoda factory while expanding operations in India",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMUZ0UmQ4OHNacnF5SEg4OU5SSjQwZEsyc3JTWjlyU2VYRmp4LWo2dUw5eHJ2c1ZHdjhYeVlkcnhCNUE2Nlg2QXNuZkJrbDZVa245bkYxa1lfY2M1bG1MVWFmU0wtNXdEb3F3VzZwLVhGZUdTZjB5Z3RhRzNWa3QxNkFNNVM4c25VbmRLWHJXM3RZTTRTaUNycXhyRjNsZ3RFaFpDUDdwRml5OHJuR1E?oc=5",
+      "source": "Sri Lanka Mirror",
+      "domain": "news.google.com",
+      "date": "11 Dec 2026 · 09:18 SL",
+      "ts": 1796960924000,
+      "snippet": "MAS to close Balangoda factory while expanding operations in India Sri Lanka Mirror",
       "fetch_type": "direct_mentions",
       "category": "low_relevance",
       "relevance_score": 0.0,
       "matched_terms": [],
       "source_rank": 3,
       "is_low_relevance": true,
-      "cluster_id": "04050b65d413",
+      "cluster_id": "e4d71b3466d9",
       "is_primary_in_cluster": true,
-      "is_new": false
+      "is_new": true
     },
     {
       "client": "hayleys",
@@ -1527,20 +1710,39 @@
     },
     {
       "client": "pcc",
-      "headline": "Colombo Christmas Breaks Ground at Port City, Unveiling Plans for a 18 Day Christmas Village",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLUt3WkljbE11UGhKdDBoM1NPMS1KR0ZINDBjTW94ZzdKTHY3UGVjNk5WY1Q5XzBHcEpLVU5kT0ZvRjRGT0JyLVUyY1E5ZDdOendjZ3IwVVJ6LXFaeVJtNnJKSGh3YnlwOVdDT2VFWkRyaUFhaXBaNkozQS1CWV9iaERpRFd6SU0zZzZZemtBNFpXQ3Y0ZGlxaThzUEI3LThZY2d4c0lEY1I3ZmxEdFU0aERUZzZNM3dHd2RHX0Z6R05JOC03LVlHaXhnVXFNVUphLVc2bUYzX2c?oc=5",
-      "source": "The Sunday Times, Sri Lanka",
+      "headline": "Colombo as a weekend destination for Indian travellers",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWE1DNTFxX0JhNWp0bFNMQUVYd3d6RjNVQ0VNTnRrWEpJcHdYd3hfV21wekZvblZOcFhlQkl3TlREWWg4UWQwTEU1cWJJb3lTWGg5aXhyT3l4dVpudnNIMWFTSzBrS000dkxzY01zekNyaVN3S21RcTkzWHZCWHQ2T21VOUc2U3dUTF9XYTBoYVNoaDhfd3drOF9NQWVpbDg2bkJYTUtkM2I?oc=5",
+      "source": "Livemint",
       "domain": "news.google.com",
-      "date": "01 Dec 2026 · 13:30 SL",
-      "ts": 1796112000000,
-      "snippet": "Colombo Christmas Breaks Ground at Port City, Unveiling Plans for a 18 Day Christmas Village The Sunday Times, Sri Lanka",
+      "date": "02 Dec 2026 · 13:30 SL",
+      "ts": 1796198400000,
+      "snippet": "Colombo as a weekend destination for Indian travellers Livemint",
+      "fetch_type": "direct_mentions",
+      "category": "low_relevance",
+      "relevance_score": 0.0,
+      "matched_terms": [],
+      "source_rank": 3,
+      "is_low_relevance": true,
+      "cluster_id": "099770b2f2f7",
+      "is_primary_in_cluster": true,
+      "is_new": true
+    },
+    {
+      "client": "pcc",
+      "headline": "Sri Lanka eyes South Indian investment in Colombo’s luxury real estate sector",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzV6OFBTWjFCNTVibEc3TVBwdVZJcWMyR1VTazBNWnAzV2RVY1VGVUs5Ml8yWktld092Q2dxXzNnZ2l2QTF2aDlXcGhTZi1XRUVOY3JqbVRoY0lxMDV4bWU2T2o1MW5wYWpldzlPenFfUWVWaHhvYTBLSXJRV0tFSG9rZkhQdGVKQVJXOG9ONmR3Um9CV3NsbHlnUGo0WVRQUnlja0RFcklQUkI4U0FDNTR3?oc=5",
+      "source": "Newswire",
+      "domain": "news.google.com",
+      "date": "02 Dec 2026 · 13:30 SL",
+      "ts": 1796198400000,
+      "snippet": "Sri Lanka eyes South Indian investment in Colombo’s luxury real estate sector Newswire",
       "fetch_type": "direct_mentions",
       "category": "low_relevance",
       "relevance_score": 0.0,
       "matched_terms": [],
       "source_rank": 1,
       "is_low_relevance": true,
-      "cluster_id": "dd70e120a255",
+      "cluster_id": "3e29a96c09e8",
       "is_primary_in_cluster": true,
       "is_new": true
     },
@@ -1564,61 +1766,99 @@
       "is_new": false
     },
     {
-      "client": "hayleys",
-      "headline": "Wins for SLIM, Emar Pharma, Commercial Bank, McLarens Group, Siyapatha Finance and Akbar Brothers on Tuesday",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdkczLTVJbEVUVkF3TFpRMUdBS0VybEZvTnpMa2Z6Nm1ManJnRXFBVXlLTWQtdTh5cDNQTXNFYkJTYUZYREZqY0JlTXFjYlVMT1F4b1J3UGFDcXhZQ1dqRnVzVVkxYW9XVzJnRGJ5cXlobUNFWm45UkQzMEZkcGpWdFZLOFBXNktSOXlPRXdTY3dLWEJ6OExvTXY1ZENYOTB5MWNQZGZvQjY5aklQWVBZZ21KMFo3Yl9ldjhWeWozMkQ?oc=5",
+      "client": "hnb",
+      "headline": "Profit-takings combine with rising oil prices to drag down bourse",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNXVXSU95NnIyV1B0dDNxWnpwYXNnSEdMRDdXd2N5WmJQWTZ1TUxXdU1TQ3hmQjBmZmUzSzREVVhyZ2ptdl9WTzFuMzNJVElQWGFEUVBjRDNKZDZ1X0M1V2lIN3Ytd3d4NmlyUENPdTB6cWw0MnFKM3AtWDhRYkd3ZjhtQzc4eTNCSks5MA?oc=5",
       "source": "Island.lk",
       "domain": "news.google.com",
-      "date": "26 Nov 2026 · 13:30 SL",
-      "ts": 1795680000000,
-      "snippet": "Wins for SLIM, Emar Pharma, Commercial Bank, McLarens Group, Siyapatha Finance and Akbar Brothers on Tuesday Island.lk",
+      "date": "28 Nov 2026 · 13:30 SL",
+      "ts": 1795852800000,
+      "snippet": "Profit-takings combine with rising oil prices to drag down bourse Island.lk",
       "fetch_type": "direct_mentions",
       "category": "low_relevance",
       "relevance_score": 0.0,
       "matched_terms": [],
       "source_rank": 3,
       "is_low_relevance": true,
-      "cluster_id": "96c2fc0019cb",
+      "cluster_id": "b07ddfecef7e",
       "is_primary_in_cluster": true,
       "is_new": true
     },
     {
-      "client": "hayleys",
-      "headline": "‘Dull investor sentiment’ enervates stock trading",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2a0FGMGNBZWg1cTRncVNOQTFMbFNZVEx3S20tVmhid0tpVjlJNE5RbDRwYncwLTZBeFBwN3FYcUFXa0tsWDdKVzFIX1hTZUw2ZW9QT21aU25hWWxmWERhNExZZUNYUlJFMHJtbTZxdjZkN0lo?oc=5",
-      "source": "Island.lk",
-      "domain": "news.google.com",
-      "date": "24 Nov 2026 · 13:30 SL",
-      "ts": 1795507200000,
-      "snippet": "‘Dull investor sentiment’ enervates stock trading Island.lk",
-      "fetch_type": "direct_mentions",
-      "category": "low_relevance",
-      "relevance_score": 0.0,
-      "matched_terms": [],
-      "source_rank": 3,
-      "is_low_relevance": true,
-      "cluster_id": "82e7249d1dac",
-      "is_primary_in_cluster": true,
-      "is_new": false
-    },
-    {
       "client": "mas",
-      "headline": "Sri Lanka’s garment industry gets green boost through EU-funded project",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMXdUV3dyVmViTTl6clBHS2FKVU1sOHNxdHRyWkFlQUt5RWtEcWE5d01UWlZrWjUxTzFaSzRCSVh1azZXc2FOVTJOTEVqNUxUaDltZ1FpdVdzQTdTR0xzOTZmYTNIWGlDTWREX1N2T1BaYm9LRGQ1OWFIdWRDOF81ZTVqc1R4TTV1X1JrSjZ2VkR4NEdwb01ZeHdSZHY0dVRHN3NaYS1wZ2Q3Zw?oc=5",
-      "source": "Newswire",
+      "headline": "Janali and Yasitha bag second tennis titles",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMDd4a25rS3Znb1RoUnRXcEJzZzNmQnRfb1NvV0UyY1FQMXh4V0lCWEJRWG5EdHNwOTNxakgydGJMQmIydGNjMC1UR2Z2aFh3empjeUdkdGRFUG9BVEo2TEJkWU1FbF9ITWN0X3N5MkNVVzd5eERFNnZjZmRoWm1vN1poMHRiTEpFbnlyZEZXeTdkQQ?oc=5",
+      "source": "Daily Mirror - Sri Lanka",
       "domain": "news.google.com",
-      "date": "23 Nov 2026 · 19:38 SL",
-      "ts": 1795442887000,
-      "snippet": "Sri Lanka’s garment industry gets green boost through EU-funded project Newswire",
+      "date": "28 Nov 2026 · 13:30 SL",
+      "ts": 1795852800000,
+      "snippet": "Janali and Yasitha bag second tennis titles Daily Mirror - Sri Lanka",
       "fetch_type": "direct_mentions",
       "category": "low_relevance",
       "relevance_score": 0.0,
       "matched_terms": [],
       "source_rank": 1,
       "is_low_relevance": true,
-      "cluster_id": "3e55a183d41a",
+      "cluster_id": "d8bbefdebca8",
+      "is_primary_in_cluster": true,
+      "is_new": true
+    },
+    {
+      "client": "pcc",
+      "headline": "Colombo Christmas Breaks Ground at Port City, Unveiling Plans for a 18 Day Christmas Village",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMFFkRWFmbVFfUVR6SXdtcW02aWVKaEotSEV3d3E0dm9KSlRCOVNpQWo4SmtwUUFfaW1oWklkV0l4MThyeFozdkZHcW1pZ2o1bWVacnVSbkdCZVpDX1hsLVhHakExMEgxNEM0ckRBdUhJVEJjOG5WQ2ZzUDNBR2FRMGd1bTlzdmVNUGx1MXdOSVJBZTBFaFVNMkVMNFVteXZuWEhidmNBVXhUYzFzdVdZMXRtZXlEb2RRRHFNUG1GSjJQQ21qaXYxeg?oc=5",
+      "source": "Colombo Gazette",
+      "domain": "news.google.com",
+      "date": "26 Nov 2026 · 13:30 SL",
+      "ts": 1795680000000,
+      "snippet": "Colombo Christmas Breaks Ground at Port City, Unveiling Plans for a 18 Day Christmas Village Colombo Gazette",
+      "fetch_type": "direct_mentions",
+      "category": "low_relevance",
+      "relevance_score": 0.0,
+      "matched_terms": [],
+      "source_rank": 1,
+      "is_low_relevance": true,
+      "cluster_id": "dd70e120a255",
       "is_primary_in_cluster": true,
       "is_new": false
+    },
+    {
+      "client": "pcc",
+      "headline": "South Asia’s first 4,000-seat Air Dome set to open next month",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdW1SaXlUVHJRU0t5amNJb1J4N1NKRUtmTVJHdDM4QkZWMXJFWmxVUHlMaFJ0UGJ4cFgwV09qVzZMSkVwS0xYY1VQNjFSOGNZd2FXSmpxSnBidHpyUzlzTVFkWWNjN183bnRBelJ6RTF6SDRvVU15bUlwQ3FWbXpucWdhX2RxSUFxaElJLThTQ0c0a0xkdU9SaHdtVnJYNWc3WktPbVgzWVZWYm13RGI3TWNmSEVwY3Y4d2c?oc=5",
+      "source": "Daily Mirror - Sri Lanka",
+      "domain": "news.google.com",
+      "date": "25 Nov 2026 · 13:30 SL",
+      "ts": 1795593600000,
+      "snippet": "South Asia’s first 4,000-seat Air Dome set to open next month Daily Mirror - Sri Lanka",
+      "fetch_type": "direct_mentions",
+      "category": "low_relevance",
+      "relevance_score": 0.0,
+      "matched_terms": [],
+      "source_rank": 1,
+      "is_low_relevance": true,
+      "cluster_id": "8c81569abb8c",
+      "is_primary_in_cluster": true,
+      "is_new": true
+    },
+    {
+      "client": "hayleys",
+      "headline": "Strong.Lk celebrates 10-year anniversary with donation to Animal Welfare Protection Association",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOEVZLWZoTFZtYkpJaTFvUmpZTVc5Z2hUZHJHYWl0SVpwRDlTWDlMWGpqSVNta2RTQ3Y1cW1yLTlzSUc1QUFkdERIdjBTU3EtOTBGM1RTbWRYd2hsZW8tUjBUSk5ONktxNS0wT2p5aEZEZFU5YXVsMEZOS0VueVRkRjlDNm1PeGtkM05EX2hWVlNjUE9iRWtWZm5WMnZPQ3Y0VmNkWGlhVGd4TG5vV2Uxb0YzSEo?oc=5",
+      "source": "Island.lk",
+      "domain": "news.google.com",
+      "date": "24 Nov 2026 · 05:34 SL",
+      "ts": 1795478694000,
+      "snippet": "Strong.Lk celebrates 10-year anniversary with donation to Animal Welfare Protection Association Island.lk",
+      "fetch_type": "direct_mentions",
+      "category": "low_relevance",
+      "relevance_score": 0.0,
+      "matched_terms": [],
+      "source_rank": 3,
+      "is_low_relevance": true,
+      "cluster_id": "c22c64135388",
+      "is_primary_in_cluster": true,
+      "is_new": true
     },
     {
       "client": "hayleys",
@@ -1657,51 +1897,62 @@
       "cluster_id": "af6cfddf9c49",
       "is_primary_in_cluster": true,
       "is_new": false
-    },
-    {
-      "client": "hnb",
-      "headline": "Decline in stock trading arrests initial positive spurt in bourse",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbzF1MXd3anotMEhvcTlOLXJkVzU1alJaYnBCTFFlN2VPUW5xYWEwZHpDckFLM0pqRnJwbGZHOE9IMDNjN2UyWWxuUERESEhJOHR3T1FvQVNiSUtTWDdmU1VycURWUG1oOExha2ZCWV9BZDZDSlhTVEhONjJUUm9Ec3lvX1VfQ2VQWVpjMw?oc=5",
-      "source": "Island.lk",
-      "domain": "news.google.com",
-      "date": "19 Nov 2026 · 13:30 SL",
-      "ts": 1795075200000,
-      "snippet": "Decline in stock trading arrests initial positive spurt in bourse Island.lk",
-      "fetch_type": "direct_mentions",
-      "category": "low_relevance",
-      "relevance_score": 0.0,
-      "matched_terms": [],
-      "source_rank": 3,
-      "is_low_relevance": true,
-      "cluster_id": "1fca91244d8b",
-      "is_primary_in_cluster": true,
-      "is_new": false
     }
   ],
   "clusters_summary": [
     {
-      "cluster_id": "7ed91e7f75ad",
-      "primary_headline": "CFMOTO and ZEEHO Extend Islandwide Dealer Network",
+      "cluster_id": "8f9e563abd8f",
+      "primary_headline": "Sri Lanka’s No. 1 NEV brand BYD launches seven-seater Ti7 SUV",
+      "primary_source": "Island.lk",
+      "also_covered_count": 1
+    },
+    {
+      "cluster_id": "e6c2463922d7",
+      "primary_headline": "HONOR Secures Two Golds and a Silver at SLIM Brand Excellence Awards 2026",
       "primary_source": "Lanka Business News",
       "also_covered_count": 0
     },
     {
-      "cluster_id": "c8db41d34a70",
-      "primary_headline": "Hayleys Solar Brings Sustainable Water Access to Wildlife at Yala National Park",
-      "primary_source": "Lanka Business News",
+      "cluster_id": "0ad14177b8ba",
+      "primary_headline": "HNB Life raises the bar for employee experience with Taste of Talent 2026",
+      "primary_source": "Island.lk",
+      "also_covered_count": 1
+    },
+    {
+      "cluster_id": "efe2a543ef82",
+      "primary_headline": "Foreign investors dump Sri Lankan rupee bonds for eighth straight week",
+      "primary_source": "Tamil Guardian",
       "also_covered_count": 0
     },
     {
-      "cluster_id": "8b8cd39e2d8b",
-      "primary_headline": "Global economic risks: CBSL Governor calls for forward-looking policies",
-      "primary_source": "The Morning",
+      "cluster_id": "9dbb2536b8f6",
+      "primary_headline": "India trains 60 Sri Lankan Central Bank officials in Chennai",
+      "primary_source": "Tamil Guardian",
+      "also_covered_count": 0
+    },
+    {
+      "cluster_id": "042079fc5afc",
+      "primary_headline": "CBSL rates today: Rupee depreciates further against US Dollar",
+      "primary_source": "Newswire",
+      "also_covered_count": 1
+    },
+    {
+      "cluster_id": "3dd48a77b948",
+      "primary_headline": "Capacity building program for 60 CBSL officers in India | Daily FT - newspaper",
+      "primary_source": "Magzter",
+      "also_covered_count": 0
+    },
+    {
+      "cluster_id": "f91563a4a990",
+      "primary_headline": "MAS Holdings strongly rejects claims of a shift to Tamil Nadu, reiterates continued commitment to Sri Lanka",
+      "primary_source": "Daily FT",
       "also_covered_count": 0
     },
     {
       "cluster_id": "18bbee2994f3",
       "primary_headline": "Ansell opens global Talent Excellence Hub at Port City Colombo",
-      "primary_source": "Ceylon Daily News",
-      "also_covered_count": 1
+      "primary_source": "Daily FT",
+      "also_covered_count": 0
     },
     {
       "cluster_id": "63ca1c6973d5",
@@ -1710,9 +1961,9 @@
       "also_covered_count": 0
     },
     {
-      "cluster_id": "042079fc5afc",
-      "primary_headline": "CBSL rates today: Rupee depreciates further against US Dollar",
-      "primary_source": "Newswire",
+      "cluster_id": "d798cd83f8e8",
+      "primary_headline": "Central Bank conducts 15th IRC and 7th CBSL-ADB-APAEA Joint Workshop",
+      "primary_source": "Daily Mirror - Sri Lanka",
       "also_covered_count": 1
     },
     {
@@ -1734,10 +1985,16 @@
       "also_covered_count": 0
     },
     {
+      "cluster_id": "18a5bb6f1cdb",
+      "primary_headline": "CBSL Governor calls for forward-looking policies to tackle global economic risks",
+      "primary_source": "Ada Derana",
+      "also_covered_count": 0
+    },
+    {
       "cluster_id": "42817279ac8a",
       "primary_headline": "Hatton National Bank PLC (HNB-X0000.CM) Seasonal returns chart",
       "primary_source": "Yahoo Finance UK",
-      "also_covered_count": 0
+      "also_covered_count": 1
     },
     {
       "cluster_id": "0d69771454bc",
@@ -1746,9 +2003,9 @@
       "also_covered_count": 1
     },
     {
-      "cluster_id": "20dd9b7172c5",
-      "primary_headline": "Hayleys Fentons wins gold at the 2026 National Management Excellence Awards - Lanka Business News",
-      "primary_source": "Howl.Link",
+      "cluster_id": "f0c234f9c6d1",
+      "primary_headline": "Hayleys Mobility opens CFMOTO’s authorised dealership in Piliyandala",
+      "primary_source": "Daily Mirror - Sri Lanka",
       "also_covered_count": 0
     },
     {
@@ -1770,6 +2027,24 @@
       "also_covered_count": 0
     },
     {
+      "cluster_id": "dab38407e0f2",
+      "primary_headline": "Is MAS Holdings Moving to Tamil Nadu? Misleading",
+      "primary_source": "Fact Crescendo Sri Lanka",
+      "also_covered_count": 0
+    },
+    {
+      "cluster_id": "743d4aef2638",
+      "primary_headline": "No Crypto for Local Payments: CBSL Governor Outlines Legal Limits on Digital Assets",
+      "primary_source": "Ada Derana Biz English",
+      "also_covered_count": 0
+    },
+    {
+      "cluster_id": "1b53d2bbfa01",
+      "primary_headline": "CBSL Issues Public Warning Against Max App Media Ltd. and Affiliates for Operating Prohibited Schemes",
+      "primary_source": "Ada Derana Biz English",
+      "also_covered_count": 0
+    },
+    {
       "cluster_id": "32709e70d879",
       "primary_headline": "Hayleys Mobility Opens Sri Lanka’s First CFMOTO Flagship Showroom",
       "primary_source": "Ada Derana Biz English",
@@ -1782,15 +2057,15 @@
       "also_covered_count": 0
     },
     {
-      "cluster_id": "3a90b4d39218",
-      "primary_headline": "No. 1 NEV Brand BYD Opens Jaffna 3S, the Only Brand in the Northern Province to Offer Sales, Service and Spare Parts Together",
+      "cluster_id": "075a71272f41",
+      "primary_headline": "Galadari Hotels announces brand launch event for 'Radisson Blu Hotel Galadari Colombo'",
       "primary_source": "Ada Derana Biz English",
       "also_covered_count": 0
     },
     {
-      "cluster_id": "2522c1ca51aa",
-      "primary_headline": "Central Bank of Sri Lanka to pay for coal imports",
-      "primary_source": "Maritime Gateway",
+      "cluster_id": "3a90b4d39218",
+      "primary_headline": "No. 1 NEV Brand BYD Opens Jaffna 3S, the Only Brand in the Northern Province to Offer Sales, Service and Spare Parts Together",
+      "primary_source": "Ada Derana Biz English",
       "also_covered_count": 0
     },
     {
@@ -1806,6 +2081,24 @@
       "also_covered_count": 0
     },
     {
+      "cluster_id": "304bc13bfd74",
+      "primary_headline": "Harsha demands credible growth plan amid Treasury-CBSL tug-of-war",
+      "primary_source": "Daily FT",
+      "also_covered_count": 0
+    },
+    {
+      "cluster_id": "60817a745466",
+      "primary_headline": "CBSL Governor calls for shift from economic stabilisation to productivity-led transformation",
+      "primary_source": "Daily FT",
+      "also_covered_count": 0
+    },
+    {
+      "cluster_id": "81eebc169e46",
+      "primary_headline": "CA Sri Lanka honours Corporate Reporting Excellence at 61st TAGS Awards 2026",
+      "primary_source": "Ceylon Daily News",
+      "also_covered_count": 1
+    },
+    {
       "cluster_id": "4ba87e02fb95",
       "primary_headline": "HNB named Lanka’s Best Private Bank 2026 by The Asian Banker",
       "primary_source": "Ceylon Daily News",
@@ -1815,12 +2108,6 @@
       "cluster_id": "5be805ff51d7",
       "primary_headline": "Sri Lanka’s gold reserves increase by 33.3% in November – CBSL",
       "primary_source": "Ada Derana",
-      "also_covered_count": 0
-    },
-    {
-      "cluster_id": "04050b65d413",
-      "primary_headline": "Wins for McLarens Group, Expo Lanka NDB, SLIM, South Asian Technologies and Akbar Brothers Group on Saturday",
-      "primary_source": "Island.lk",
       "also_covered_count": 0
     },
     {
@@ -1834,6 +2121,24 @@
       "primary_headline": "60-year-old man dies after falling into sea at Colombo Port City",
       "primary_source": "The Morning",
       "also_covered_count": 1
+    },
+    {
+      "cluster_id": "a0fb5c7b342a",
+      "primary_headline": "Sri Lanka’s inflation driven by supply, global shocks – CBSL Governor",
+      "primary_source": "Ceylon Daily News",
+      "also_covered_count": 0
+    },
+    {
+      "cluster_id": "a5b4d4a52fef",
+      "primary_headline": "MAS Holdings closes Balangoda factory and limits Kilinochchi operations",
+      "primary_source": "Gossip Lanka News",
+      "also_covered_count": 0
+    },
+    {
+      "cluster_id": "e4d71b3466d9",
+      "primary_headline": "MAS to close Balangoda factory while expanding operations in India",
+      "primary_source": "Sri Lanka Mirror",
+      "also_covered_count": 0
     },
     {
       "cluster_id": "a75ad6936cf6",
@@ -1854,10 +2159,28 @@
       "also_covered_count": 0
     },
     {
+      "cluster_id": "b7974e39ea5f",
+      "primary_headline": "A new chapter in preventive healthcare: Hayleys introduces NURA to Sri Lanka",
+      "primary_source": "Newswire",
+      "also_covered_count": 0
+    },
+    {
+      "cluster_id": "114aaf9b5b53",
+      "primary_headline": "Sustainable city by design: Master planning of Port City Colombo",
+      "primary_source": "Daily FT",
+      "also_covered_count": 0
+    },
+    {
       "cluster_id": "61b9c53e2b35",
       "primary_headline": "HNB Life’s Fitch Rating upgraded to A+(lka) with Stable Outlook",
       "primary_source": "Daily Mirror - Sri Lanka",
       "also_covered_count": 2
+    },
+    {
+      "cluster_id": "90768a2ef279",
+      "primary_headline": "HNB cards offer up to 70% seasonal savings",
+      "primary_source": "Daily Mirror - Sri Lanka",
+      "also_covered_count": 0
     },
     {
       "cluster_id": "23c24dc79a65",
@@ -1866,15 +2189,9 @@
       "also_covered_count": 0
     },
     {
-      "cluster_id": "0119f1afd277",
-      "primary_headline": "External sector: Reserve assets surpass $ 7.1 b: CBSL",
-      "primary_source": "The Morning",
-      "also_covered_count": 1
-    },
-    {
-      "cluster_id": "38b1aa7ed14a",
-      "primary_headline": "Sri Lanka stocks close up 0.25-pct, led by HNB and Lion Brewery",
-      "primary_source": "EconomyNext",
+      "cluster_id": "cafe64f4b40a",
+      "primary_headline": "Indices close in green",
+      "primary_source": "Daily Mirror - Sri Lanka",
       "also_covered_count": 0
     },
     {
@@ -1890,6 +2207,18 @@
       "also_covered_count": 0
     },
     {
+      "cluster_id": "099770b2f2f7",
+      "primary_headline": "Colombo as a weekend destination for Indian travellers",
+      "primary_source": "Livemint",
+      "also_covered_count": 0
+    },
+    {
+      "cluster_id": "3e29a96c09e8",
+      "primary_headline": "Sri Lanka eyes South Indian investment in Colombo’s luxury real estate sector",
+      "primary_source": "Newswire",
+      "also_covered_count": 0
+    },
+    {
       "cluster_id": "87481a14e24e",
       "primary_headline": "Sri Lanka’s Hayleys backs Expo 2027 as EDB moves to clear export bottlenecks",
       "primary_source": "EconomyNext",
@@ -1899,12 +2228,6 @@
       "cluster_id": "c06672cb1baf",
       "primary_headline": "Sri Lanka stocks open up 0.28-pct; HNB, Commercial Bank gain",
       "primary_source": "EconomyNext",
-      "also_covered_count": 0
-    },
-    {
-      "cluster_id": "dd70e120a255",
-      "primary_headline": "Colombo Christmas Breaks Ground at Port City, Unveiling Plans for a 18 Day Christmas Village",
-      "primary_source": "The Sunday Times, Sri Lanka",
       "also_covered_count": 0
     },
     {
@@ -1926,16 +2249,28 @@
       "also_covered_count": 0
     },
     {
-      "cluster_id": "71e2e5befd22",
-      "primary_headline": "HNB returns as partner of Soul Sounds’ Moods of Christmas at Cinnamon Grand Colombo",
-      "primary_source": "Ceylon Daily News",
+      "cluster_id": "42c3cf6c4635",
+      "primary_headline": "Wins for McLarens and Brandix Essentials on Saturday",
+      "primary_source": "Island.lk",
+      "also_covered_count": 0
+    },
+    {
+      "cluster_id": "b07ddfecef7e",
+      "primary_headline": "Profit-takings combine with rising oil prices to drag down bourse",
+      "primary_source": "Island.lk",
+      "also_covered_count": 0
+    },
+    {
+      "cluster_id": "d8bbefdebca8",
+      "primary_headline": "Janali and Yasitha bag second tennis titles",
+      "primary_source": "Daily Mirror - Sri Lanka",
       "also_covered_count": 1
     },
     {
-      "cluster_id": "13189aa1d261",
-      "primary_headline": "CBSL rates: Sri Lankan Rupee depreciates further against US Dollar",
-      "primary_source": "Newswire",
-      "also_covered_count": 2
+      "cluster_id": "71e2e5befd22",
+      "primary_headline": "HNB returns as partner of Soul Sounds’ Moods of Christmas at Cinnamon Grand Colombo",
+      "primary_source": "Ceylon Daily News",
+      "also_covered_count": 0
     },
     {
       "cluster_id": "c1109c4f67b4",
@@ -1950,16 +2285,10 @@
       "also_covered_count": 0
     },
     {
-      "cluster_id": "96c2fc0019cb",
-      "primary_headline": "Wins for SLIM, Emar Pharma, Commercial Bank, McLarens Group, Siyapatha Finance and Akbar Brothers on Tuesday",
-      "primary_source": "Island.lk",
-      "also_covered_count": 0
-    },
-    {
       "cluster_id": "b5aabc924225",
       "primary_headline": "Port City Colombo Investor Forum Held in Singapore",
       "primary_source": "Colombo Gazette",
-      "also_covered_count": 3
+      "also_covered_count": 2
     },
     {
       "cluster_id": "c34202531ff3",
@@ -1968,10 +2297,22 @@
       "also_covered_count": 0
     },
     {
+      "cluster_id": "dd70e120a255",
+      "primary_headline": "Colombo Christmas Breaks Ground at Port City, Unveiling Plans for a 18 Day Christmas Village",
+      "primary_source": "Colombo Gazette",
+      "also_covered_count": 0
+    },
+    {
       "cluster_id": "bbdf4ef9e66d",
       "primary_headline": "HNB Life celebrates multiple wins at National Sales Awards 2026",
       "primary_source": "Daily Mirror - Sri Lanka",
       "also_covered_count": 1
+    },
+    {
+      "cluster_id": "8c81569abb8c",
+      "primary_headline": "South Asia’s first 4,000-seat Air Dome set to open next month",
+      "primary_source": "Daily Mirror - Sri Lanka",
+      "also_covered_count": 0
     },
     {
       "cluster_id": "29b059dc0dcf",
@@ -1986,27 +2327,21 @@
       "also_covered_count": 0
     },
     {
-      "cluster_id": "82e7249d1dac",
-      "primary_headline": "‘Dull investor sentiment’ enervates stock trading",
-      "primary_source": "Island.lk",
-      "also_covered_count": 0
-    },
-    {
       "cluster_id": "ca4ecaadaf58",
       "primary_headline": "South Asia’s first Air Dome established at Colombo Port City",
       "primary_source": "Ada Derana",
       "also_covered_count": 1
     },
     {
-      "cluster_id": "52f63919b751",
-      "primary_headline": "NURA set to enter Sri Lanka through a strategic partnership with Hayleys",
+      "cluster_id": "c22c64135388",
+      "primary_headline": "Strong.Lk celebrates 10-year anniversary with donation to Animal Welfare Protection Association",
       "primary_source": "Island.lk",
       "also_covered_count": 0
     },
     {
-      "cluster_id": "3e55a183d41a",
-      "primary_headline": "Sri Lanka’s garment industry gets green boost through EU-funded project",
-      "primary_source": "Newswire",
+      "cluster_id": "59d88430f6d0",
+      "primary_headline": "CBSL tightens checks on $ 50,000 import advances after repeated abuse",
+      "primary_source": "Daily FT",
       "also_covered_count": 0
     },
     {
@@ -2034,51 +2369,27 @@
       "also_covered_count": 0
     },
     {
-      "cluster_id": "347372a4eeea",
-      "primary_headline": "NURA partners with Hayleys subsidiary to expand into Sri Lanka",
-      "primary_source": "Hiru News",
-      "also_covered_count": 0
-    },
-    {
       "cluster_id": "6b7a2176e717",
       "primary_headline": "CHEC, Home Lands launch construction at Port City Colombo",
       "primary_source": "The Sunday Times, Sri Lanka",
-      "also_covered_count": 3
+      "also_covered_count": 1
     },
     {
-      "cluster_id": "6736d81343ef",
-      "primary_headline": "Inflation likely to exceed 9% this month — CBSL Governor",
-      "primary_source": "Island.lk",
-      "also_covered_count": 0
-    },
-    {
-      "cluster_id": "8caf119117ca",
-      "primary_headline": "Near term inflation in Sri Lanka could hit 9 percent – CBSL Governor",
-      "primary_source": "Island.lk",
-      "also_covered_count": 0
-    },
-    {
-      "cluster_id": "cafe64f4b40a",
-      "primary_headline": "Indices close in green",
+      "cluster_id": "046d232dd0be",
+      "primary_headline": "Colombo Port City grants rule-based incentives with clear eligibility and approval framework",
       "primary_source": "Daily Mirror - Sri Lanka",
       "also_covered_count": 0
     },
     {
-      "cluster_id": "03eb5d8bf635",
-      "primary_headline": "CBSL rates: Rupee steady against US Dollar",
-      "primary_source": "Newswire",
-      "also_covered_count": 1
+      "cluster_id": "c43398e5f48c",
+      "primary_headline": "HNB FINANCE surpasses Rs.100bn in assets as 1H profit rises 50%",
+      "primary_source": "Daily Mirror - Sri Lanka",
+      "also_covered_count": 0
     },
     {
-      "cluster_id": "e360853a0ab0",
-      "primary_headline": "HNB FINANCE surpasses Rs. 100 billion in assets as first-half profit rises 50%",
+      "cluster_id": "36fd90c2ca9d",
+      "primary_headline": "Alumex wins silver at Presidential Environmental Awards",
       "primary_source": "Ceylon Daily News",
-      "also_covered_count": 1
-    },
-    {
-      "cluster_id": "1fca91244d8b",
-      "primary_headline": "Decline in stock trading arrests initial positive spurt in bourse",
-      "primary_source": "Island.lk",
       "also_covered_count": 0
     },
     {
@@ -2091,30 +2402,6 @@
       "cluster_id": "6203ae577492",
       "primary_headline": "Sri Lanka stocks close down 1.37-pct, dragged by Commercial Bank, HNB",
       "primary_source": "EconomyNext",
-      "also_covered_count": 0
-    },
-    {
-      "cluster_id": "6189b0de9c44",
-      "primary_headline": "Sri Lanka regulator updates list of authorised deposit-taking institutions, flags two",
-      "primary_source": "EconomyNext",
-      "also_covered_count": 0
-    },
-    {
-      "cluster_id": "e1c01d558441",
-      "primary_headline": "DENZA marks one year in Sri Lanka, redefining the luxury new energy experience",
-      "primary_source": "Newswire",
-      "also_covered_count": 0
-    },
-    {
-      "cluster_id": "26f58c5ab034",
-      "primary_headline": "Prime Melwa granted strategic business status under Colombo Port City Act",
-      "primary_source": "Newswire",
-      "also_covered_count": 0
-    },
-    {
-      "cluster_id": "e2c6904bd202",
-      "primary_headline": "Construction officially begins on Colombo Port City’s 40-storey Central Park Boulevard towers",
-      "primary_source": "Hiru News",
       "also_covered_count": 0
     },
     {
@@ -2142,6 +2429,6 @@
       "also_covered_count": 4
     }
   ],
-  "total_stories": 77,
-  "total_clusters": 77
+  "total_stories": 88,
+  "total_clusters": 88
 }
