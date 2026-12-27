@@ -126,6 +126,20 @@ def term_matches(term, text):
         return bool(re.search(r'\b' + re.escape(t) + r'\b', text))
     return t in text
 
+# Words that make a headline naming a client worth a second look. The risk_watch
+# phrases in keywords.json only match word for word, so "MAS Holdings closes
+# Balangoda factory" never matched "MAS Holdings factory closure".
+RISK_WORDS = re.compile(
+    r"\b(?:fraud|scams?|scandal|corrupt\w*|brib\w*|launder\w*|prob(?:e|es|ed)|investigat\w*|"
+    r"arrest\w*|lawsuits?|sued|sues|court|defam\w*|enjoin\w*|injunction|penalt(?:y|ies)|fined|"
+    r"recalls?|recalled|strikes?|protest\w*|layoffs?|retrench\w*|job cuts|"
+    r"clos(?:es|ed|ing|ure|ures) (?:\w+ ){0,2}(?:factor\w*|plants?|operations?|branch\w*)|"
+    r"shut(?:s|ting)? ?down|shutdown|dies|died|dead|deaths?|killed|injur\w*|drown\w*|"
+    r"accidents?|explosion|on fire|fire (?:at|in|breaks)|breach\w*|hack\w*|leak(?:s|ed)?|"
+    r"downgrad\w*|defaults?|dishonou?red|complaints?|accus\w*|alleg\w*|"
+    r"(?:rejects?|den(?:y|ies|ied)) (?:\w+ ){0,3}(?:claims?|allegations?|reports?|rumou?rs?)|"
+    r"boycott\w*|controvers\w*|backlash|misleading|loses a)\b", re.I)
+
 def classify_story(story, client_config, outlets_config, fetch_type_hint=None):
     """
     Classify a story based on keywords and rules.
@@ -169,6 +183,14 @@ def classify_story(story, client_config, outlets_config, fetch_type_hint=None):
     for term in client_config.get('risk_watch', []):
         if term_matches(term, text):
             return 'risk_watch', 0.8, [term]
+
+    # A headline that names the client and carries a risk word. Headline only:
+    # snippets often quote unrelated stories.
+    risk_word = RISK_WORDS.search(headline)
+    if risk_word and 'awareness' not in headline:  # e.g. a bank's own anti-scam campaign
+        for term in client_config.get('direct_mentions', []):
+            if term_matches(term, headline):
+                return 'risk_watch', 0.8, [term, risk_word.group(0)]
 
     # ── 4. direct_mentions ─────────────────────────────────────────────────────
     for term in client_config.get('direct_mentions', []):
