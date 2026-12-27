@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+
+# Secrets: never commit these
+.env
+.env.*
