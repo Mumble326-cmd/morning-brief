@@ -8,7 +8,7 @@ professionals, not developers. No coding knowledge needed for day-to-day use.
 ## What this tool is
 
 The Morning Brief is an automated daily media-monitoring report for Adfactors PR
-Lanka. Every weekday at 6:30 AM Sri Lanka time it searches the news for our six
+Lanka. Every weekday morning it searches the news for our six
 clients — **HNB, Hayleys, MAS, BYD, MIFL, and Port City Colombo** — groups the
 coverage by client, removes duplicates, classifies each story, and publishes a
 clean web page you can open on any device.
@@ -191,10 +191,10 @@ repo, so your local copy is usually behind. Always pull first.
 
 ## What auto-runs and when
 
-GitHub Actions runs on cron `0 1 * * 1-5` — that's **1:00 AM UTC = 6:30 AM Sri
-Lanka time, Monday to Friday**. The result is committed and published
-automatically. You can also trigger a run any time via **Actions → Run
-workflow**.
+GitHub Actions runs on cron `47 20 * * 0-4`, which is 2:17 AM Monday to Friday in Sri
+Lanka. GitHub starts scheduled runs late, about 6 hours in December 2026, so the early
+time is deliberate. The result is committed and published automatically. You can also
+trigger a run any time via **Actions → Run workflow**.
 
 ---
 

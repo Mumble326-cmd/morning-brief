@@ -2,12 +2,16 @@ name: Daily Morning Brief
 
 on:
   schedule:
-    # 1:00 AM UTC = 6:30 AM Sri Lanka time (UTC+5:30)
-    # Runs Monday to Friday
-    - cron: '0 1 * * 1-5'
+    # 20:47 UTC Sunday to Thursday = 2:17 AM Monday to Friday in Sri Lanka.
+    # GitHub starts scheduled runs late (about 6 hours in Dec 2026), so this
+    # asks early to be ready for the working day.
+    - cron: '47 20 * * 0-4'
 
   # Lets you trigger a run manually from the GitHub Actions tab
   workflow_dispatch:
+
+concurrency:
+  group: daily-brief
 
 permissions:
   contents: write  # commit the generated brief back to main
@@ -19,7 +23,7 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     outputs:
-      page_url: ${{ steps.deployment.outputs.page_url }}
+      page_url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
 
     steps:
       - name: Checkout repository
@@ -42,7 +46,7 @@ jobs:
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add index.html data/
           # Only commit if files actually changed
-          git diff --staged --quiet && echo "No changes to commit." || git commit -m "Daily brief: $(date -u +'%Y-%m-%d')"
+          git diff --staged --quiet && echo "No changes to commit." || git commit -m "Daily brief: $(TZ=Asia/Colombo date +'%Y-%m-%d')"
           git push origin HEAD:main
 
       - name: Open issue for new risk stories
@@ -52,7 +56,7 @@ jobs:
           count=$(python -c "import json; print(json.load(open('data/alerts.json')).get('alert_count', 0))" 2>/dev/null || echo 0)
           if [ "$count" -gt 0 ]; then
             python -c "import json; print(json.load(open('data/alerts.json')).get('issue_body', ''))" > /tmp/alert_body.md
-            title="Risk alert: $count new risk story(ies) — $(date -u +'%Y-%m-%d')"
+            title="Risk alert: $count new risk story(ies) — $(TZ=Asia/Colombo date +'%Y-%m-%d')"
             gh label create risk-alert --color B60205 --description "New risk_watch story in the Morning Brief" 2>/dev/null || true
             gh issue create --title "$title" --body-file /tmp/alert_body.md --label risk-alert \
               || gh issue create --title "$title" --body-file /tmp/alert_body.md
@@ -71,4 +75,15 @@ jobs:
 
       - name: Deploy to GitHub Pages
         id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      # Deploys sometimes fail because GitHub cannot find the upload yet.
+      - name: Wait before retrying the deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+
+      - name: Retry deploy
+        id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4

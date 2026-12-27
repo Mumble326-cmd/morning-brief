@@ -5,6 +5,7 @@
 # ── Settings ──────────────────────────────────────────────────────────────────
 WINDOW_DAYS  = 30          # Always fetch 30 days; user filters on the page
 MAX_STORIES  = 20          # Max stories per client per mode (pre-filter)
+NEW_MAX_AGE_DAYS = 5       # Older stories never get the NEW badge or a risk alert
 OUTPUT_FILE  = 'index.html'
 
 # ── Clients ───────────────────────────────────────────────────────────────────

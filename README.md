@@ -4,7 +4,7 @@ Daily automated news briefing for 6 clients (HNB, Hayleys, MAS, BYD, MIFL, Port 
 
 ## Features
 
-- **Daily automation** via GitHub Actions (6:30 AM Sri Lanka time)
+- **Daily automation** via GitHub Actions (weekday mornings, Sri Lanka time)
 - **6 client briefings** with separate governance (keywords, exclusions, priority sources)
 - **Story classification** into 5 categories: Direct Mention, Industry, Market Watch, Risk Watch, Low Relevance
 - **Duplicate detection** using normalized title comparison + date proximity (2-hour window)
@@ -28,7 +28,7 @@ python brief.py
 Generates `index.html` + `data/latest.json` + `data/archive/YYYY-MM-DD.json`
 
 ### Automated Run
-GitHub Actions triggers daily at 6:30 AM (SL time). Workflow defined in `.github/workflows/daily-brief.yml`.
+GitHub Actions triggers on weekdays, asked for at 2:17 AM SL time because GitHub starts scheduled runs hours late. Workflow defined in `.github/workflows/daily-brief.yml`.
 
 ## Configuration
 
@@ -144,7 +144,7 @@ data/
   archive/
     2026-06-11.json   — Daily snapshot (historical tracking)
 .github/workflows/
-  daily-brief.yml     — GitHub Actions automation (6:30 AM SL time)
+  daily-brief.yml     — GitHub Actions automation (weekdays)
 ```
 
 ## Future Enhancements

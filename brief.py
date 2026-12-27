@@ -25,7 +25,7 @@ from pathlib import Path
 
 import feedparser
 
-from config import CLIENTS, SL_SIGNALS, WINDOW_DAYS, MAX_STORIES, OUTPUT_FILE, DIRECT_FEEDS
+from config import CLIENTS, SL_SIGNALS, WINDOW_DAYS, MAX_STORIES, OUTPUT_FILE, DIRECT_FEEDS, NEW_MAX_AGE_DAYS
 from utils import (
     load_json, save_json, normalize_text, extract_domain, source_rank,
     source_name_rank, effective_source_rank,
@@ -1625,7 +1625,10 @@ def main():
 
     # ── Merge manual clippings (pre-classified, injected after auto-classify) ─
     manual_data = load_json('manual_articles.json', {'articles': []})
-    manual_articles = manual_data.get('articles', [])
+    # Clips leave the brief once they are older than the window, like any other
+    # story. Add "pinned": true to a clip in manual_articles.json to keep it.
+    manual_articles = [a for a in manual_data.get('articles', [])
+                       if a.get('pinned') or a.get('ts', 0) >= cutoff_ms]
     for art in manual_articles:
         art['is_manual']             = True
         art['is_low_relevance']      = False
@@ -1714,8 +1717,12 @@ def main():
     # ── Mark new-since-yesterday stories ──────────────────────────────────────
     today_iso = generated_at.astimezone(SL_TZ).date().isoformat()
     prev_urls, prev_cids, prev_date = load_previous_story_keys(today_iso)
+    # Google News can resurface an old story under a new link, so a story must
+    # also be recent to count as new.
+    new_cutoff_ms = int((generated_at - timedelta(days=NEW_MAX_AGE_DAYS)).timestamp() * 1000)
     for s in clustered_stories:
         s['is_new'] = bool(prev_date) and \
+            s.get('ts', 0) >= new_cutoff_ms and \
             s.get('url') not in prev_urls and \
             s.get('cluster_id') not in prev_cids
     n_new = sum(1 for s in clustered_stories if s['is_new'])
